@@ -1,0 +1,51 @@
+{
+    "name": "@atreid/web",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "next dev",
+        "build": "node ../../ops/scripts/copy-circuits.mjs && next build",
+        "start": "next start",
+        "typecheck": "tsc --noEmit",
+        "lint": "tsc --noEmit",
+        "test": "vitest run",
+        "e2e": "playwright test"
+    },
+    "dependencies": {
+        "@aztec/bb.js": "5.3.0",
+        "@noir-lang/noir_js": "1.0.0",
+        "@tanstack/react-query": "5.108.4",
+        "@atreid/sdk": "workspace:*",
+        "@atreid/shared": "workspace:*",
+        "@atreid/veil": "workspace:*",
+        "lightweight-charts": "5.4.0",
+        "lucide-react": "1.79.0",
+        "marked": "18.3.0",
+        "next": "16.4.6",
+        "postgres": "4.1.1",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "recharts": "3.11.1",
+        "server-only": "0.0.1",
+        "three": "0.187.0",
+        "viem": "2.58.6",
+        "wagmi": "3.7.11",
+        "zod": "4.6.7"
+    },
+    "devDependencies": {
+        "@lhci/cli": "0.16.1",
+        "@playwright/test": "1.65.1",
+        "@tailwindcss/postcss": "4.3.5",
+        "@types/node": "26.6.7",
+        "@types/react": "19.3.1",
+        "@types/react-dom": "19.3.0",
+        "@types/three": "0.187.0",
+        "tailwindcss": "4.3.5",
+        "typescript": "7.0.2",
+        "vitest": "5.1.1"
+    },
+    "engines": {
+        "node": "24.x"
+    }
+}

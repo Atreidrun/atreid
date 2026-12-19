@@ -1,0 +1,7 @@
+.vercel
+.env*
+/.lighthouseci/
+/lhci/
+/test-results/
+/e2e-results.json
+*.tsbuildinfo

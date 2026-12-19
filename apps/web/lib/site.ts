@@ -1,0 +1,2 @@
+// The site's own https origin, read at run time: SITE_URL on the launch site, else the platform's production domain.
+export const SITE = process.env.SITE_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : process.env.RAILWAY_PUBLIC_DOMAIN ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}` : "http://localhost:3000");
