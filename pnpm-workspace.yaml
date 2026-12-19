@@ -1,0 +1,13 @@
+packages:
+  - "packages/*"
+  - "apps/*"
+  - "ops"
+minimumReleaseAgeExclude:
+  - viem@2.58.6
+  - "@types/node@26.6.7"
+  - hono@4.13.22
+  - "@types/react@19.3.1"
+  - lucide-react@1.79.0
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: true

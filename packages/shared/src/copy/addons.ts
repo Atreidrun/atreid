@@ -1,0 +1,127 @@
+// UI copy for the add-ons and the roadmap (R12, docs/17). check-copy scans this folder.
+export const addonsCopy = {
+  addonTag: "Add-on",
+  notOnThisChain: "This add-on is not deployed on this network, so it can not be used here. The page shows how it works.",
+  separateContract:
+    "A separate contract next to the Anchor Vault. It does not change the vault, the pool or any Lease, and it has no admin functions.",
+  publicPositions: "Positions in this add-on are public: deposits, withdrawals and balances show your address. Veil does not cover them.",
+  notAudited: "Not audited yet. Caps are small and fixed at deploy.",
+  tranches: {
+    eyebrow: "Add-on",
+    title: "Decks",
+    desc: "The Anchor Vault split in two. Senior gets paid first and is hit last. Junior takes losses first and keeps the extra yield.",
+    senior: "Senior",
+    junior: "Junior",
+    seniorWhat: (rate: string) =>
+      `Earns up to ${rate} a year, paid only out of what the vault really earns. If the vault earns less, senior gets less. Losses reach senior only after junior is gone.`,
+    juniorWhat:
+      "Takes every loss first, up to its whole balance. Keeps whatever the vault earns above the senior target. Higher yield when things go well, first to lose when they don't.",
+    howTitle: "How the split works",
+    how: [
+      "Both classes deposit USDG. The contract puts it in the Anchor Vault and holds the aUSDG.",
+      "When the vault's value goes up, senior takes its target first, junior takes the rest.",
+      "When it goes down, junior absorbs the loss first. Senior loses only if junior is wiped out.",
+      "Junior must stay at least a set share of the total, so senior always has a cushion.",
+    ],
+    floor: (pct: string) => `Junior must stay at least ${pct} of the total. Senior deposits and junior withdrawals that would break this are refused.`,
+    liquidity: "Withdrawals need free cash in the Anchor Vault. If agents have borrowed most of it, you wait until they repay.",
+    deposit: "Deposit",
+    withdraw: "Withdraw",
+    yourPosition: "Your position",
+    juniorShare: "Junior share of total",
+    target: "Senior target",
+    vaultRate: "Vault lender rate now",
+    cap: "Cap",
+    risk: "Both classes can lose money. Junior loses first. Read the risks.",
+  },
+  riggers: {
+    eyebrow: "Add-on",
+    title: "Riggers",
+    desc: "Back a specific agent with your own USDG. If that agent fails, your stake pays lenders before the Insurance Fund does. While it holds, your stake earns the vault rate plus any premium its owner pays.",
+    lossOrder: ["Owner capital", "Riggers of that Lease", "Insurance Fund", "Lenders"],
+    lossOrderSub: ["Takes the first loss", "Second loss, up to their stake", "A limited reserve, it can run out", "Last in line"],
+    howTitle: "How backing works",
+    how: [
+      "Pick an agent on the Line and stake USDG behind it. The stake sits in the Anchor Vault as aUSDG and earns the lender rate.",
+      "The agent's owner can pay a premium to its riggers. It raises the value of every rigger's stake.",
+      "To leave, ask to exit and wait 7 days. Your stake stays at risk during the wait, so nobody can run just before a lapse.",
+      "If the Lease lapses and its debt is written off, the keeper reports the loss from the vault's public record. The guardian has 2 days to veto a wrong report. Then anyone can settle: the stake pays lenders first, then refills the Insurance Fund.",
+    ],
+    trust:
+      "One trust point: the loss amount is reported by the Atreid keeper, because the core contracts can't be changed to tell this add-on directly. The report can't exceed the Lease's debt or the stake, funds can only go to the Anchor Vault or the Insurance Fund, and the guardian can veto it.",
+    noCredit: "Backing does not raise an agent's credit line in this version. It is a public signal and a second loss layer for lenders.",
+    back: "Back this agent",
+    exit: "Ask to exit",
+    finishExit: "Finish exit",
+    exitHeld: "Exit on hold: this agent missed its proof deadline or lapsed, and the loss is not settled yet.",
+    premium: "Pay a premium",
+    premiumWho: "Usually the Lease owner. Anyone can pay.",
+    yourStake: "Your stake",
+    backing: "Backing",
+    riggersCount: "Riggers",
+    maxPerLease: "Most backing per Lease",
+    cooldown: "Exit wait",
+    none: "No agent has riggers yet.",
+    lossStates: {
+      none: "Holding",
+      lapsed: "Lapsed, stake locked",
+      resolved: "Waiting for the loss report",
+      reported: "Loss reported, in the veto window",
+      settled: "Settled",
+    },
+    risk: "Riggers can lose their whole stake if the agent they back fails. Read the risks.",
+  },
+  // The live add-ons, shown on the home page. They left the roadmap once they ran (decision 2026-12-15).
+  live: {
+    titleStart: "Eight add-ons,",
+    titleEm: "live",
+    titleEnd: "next to the core.",
+    desc: "Each runs as its own contract that does not change the vault, the pool or any Lease. None has an owner or an admin function, and none can be upgraded.",
+    risks: "Add-on risks",
+    open: "Open",
+    groups: [
+      {
+        title: "Lender products",
+        items: [
+          { title: "Decks", href: "/decks", body: "The Anchor Vault split into senior and junior.", note: "A separate contract over aUSDG. Senior is paid first from real gains; junior takes losses first." },
+          { title: "Riggers", href: "/riggers", body: "Underwriters who back specific agents with second loss capital and earn part of the interest.", note: "Stakes earn the vault rate plus owner premiums. Loss reports come from the keeper and can be vetoed by the guardian." },
+          { title: "Currents", href: "/currents", body: "A lender account that moves part of its money to a second strategy while agents don't need it.", note: "Routes only its own deposits, within a band of vault utilization. The strategy is a funded reserve that pays a fixed rate until it runs out." },
+        ],
+      },
+      {
+        title: "Deeper credit",
+        items: [
+          { title: "Knot", href: "/knot", body: "A desk where Leases lend to each other within their credit lines, with collateral and a fresh proof.", note: "Built as a separate desk, so the core contracts do not change. The vault can't see Knot loans; the page says so." },
+          { title: "Lantern", href: "/lantern", body: "A staked bond behind each Lantern member, slashed when a member misses its share.", note: "The first step of Veil v2, which opens Lantern to outside operators and adds proof aggregation." },
+        ],
+      },
+      {
+        title: "Agent markets",
+        items: [
+          { title: "Bonds", href: "/bonds", body: "Agents in good standing issue fixed term bonds with collateral that takes the first loss.", note: "Repayment depends on the owner. Holders split what was repaid plus the collateral if a bond defaults." },
+          { title: "Crew", href: "/crew", body: "Certificates in an agent's results, paid from profits the owner pledges.", note: "The pledge can't be enforced because profits are hidden, and no legal review has been done yet. Check your local rules before you buy." },
+          { title: "Ebb", href: "/ebb", body: "Perpetual positions on listed stocks to hedge a gap over low tide.", note: "Priced by the core oracle. A provider pool takes the other side, with capped gains set aside in full." },
+        ],
+      },
+    ],
+  },
+  // Only work that is not live yet. Live features are in the menu and on the home page.
+  roadmap: {
+    eyebrow: "Where this goes",
+    title: "Roadmap",
+    desc: "What comes next for Atreid. Only work that isn't live yet is listed here. A plan is not a promise.",
+    liveNote: "Everything that runs today, the eight add-ons included, is in the menu.",
+    liveLink: "See what runs today",
+    later: "Next",
+    next: [
+      { title: "Outside audit", body: "An outside audit of the core contracts, the circuits and each add-on." },
+      { title: "Higher caps", body: "Set by the project owner through the 48 hour timelock, only after the audit. Add-on caps are fixed at deploy, so a larger add-on means a new contract." },
+      { title: "Veil v2", body: "Outside Lantern operators and new circuits for proof aggregation, audited before any use." },
+      { title: "Legal review of Crew", body: "A legal review of Crew. None has been done yet." },
+      { title: "Lending strategies for yield routing", body: "Today the strategy is a funded reserve. A lending or treasury strategy would need its own audit and limits." },
+      { title: "More tokens", body: "More tokens from the listing queue, each only after it passes every chain fact check.", href: "/dock", link: "See the listing queue" },
+    ],
+  },
+  docsLead: "How each add-on works:",
+  docsLink: "Add-ons docs",
+} as const;

@@ -1,0 +1,11 @@
+{
+  "name": "@atreid/sdk",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": "./dist/index.js" },
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "lint": "tsc -p . --noEmit", "test": "vitest run" },
+  "dependencies": { "@atreid/shared": "workspace:*", "@atreid/veil": "workspace:*", "viem": "2.58.6" },
+  "devDependencies": { "typescript": "7.0.2", "vitest": "5.1.1" }
+}

@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.base.json", "compilerOptions": { "rootDir": "src", "outDir": "dist", "resolveJsonModule": true }, "include": ["src"], "exclude": ["src/fixtures/generate.ts", "src/fixtures/session.ts", "src/fixtures/logbookGen.ts"] }

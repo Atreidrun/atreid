@@ -1,0 +1,16 @@
+{
+  "name": "atreid",
+  "private": true,
+  "packageManager": "pnpm@12.10.1",
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint && node ops/scripts/check-copy.mjs",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13",
+    "typescript": "7.0.2",
+    "prettier": "3.10.1"
+  }
+}

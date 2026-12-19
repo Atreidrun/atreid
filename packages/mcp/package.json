@@ -1,0 +1,16 @@
+{
+  "name": "@atreid/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": { "atreid-mcp": "dist/index.js" },
+  "main": "dist/index.js",
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "lint": "tsc -p . --noEmit", "test": "vitest run", "start": "node dist/index.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@atreid/sdk": "workspace:*",
+    "@atreid/shared": "workspace:*",
+    "viem": "2.58.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": { "typescript": "7.0.2", "vitest": "5.1.1", "@types/node": "26.6.7" }
+}

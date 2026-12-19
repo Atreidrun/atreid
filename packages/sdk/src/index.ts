@@ -1,0 +1,11 @@
+export { createAtreid, VeilAccount, httpProver, type AtreidConfig, type ProveFn, type TxPhase } from "./client.js";
+export { quoteTrade, quoteBorrow, actionRisk, liquidationRisk, healthBand, oracleOut, type ChainParams, type Market, type TradeQuote, type BorrowQuote } from "./quote.js";
+export { readSnapshot, readDebt, withInterestBuffer, repayDebtAfter, maxRepayOf, type Addresses, type Snapshot } from "./chain.js";
+export { AtreidRuleError, AtreidContractError, AtreidTxError, mapError, decodeAtreidError } from "./errors.js";
+export { decodeAccount, successor, noteWitness, pathWitness, emptyNote } from "./notes.js";
+export { onHealthProof, onFlow, onTrade, scoreOf, TIER_RULES, type ScoreComponents } from "./stats.js";
+export { openLease, nextLeaseSlot, newOperatorKey } from "./open.js";
+export { gasWithHeadroom, writeWithHeadroom } from "./gas.js";
+export { atreidChain, chainFor, CHAIN_NAMES, EXPLORER_URLS } from "./net.js";
+export { fetchNoteRows, NOTE_PAGE, type NoteRow } from "./pages.js";
+export * as agentLayer from "./agentlayer/index.js";
