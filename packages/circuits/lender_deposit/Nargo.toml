@@ -1,0 +1,9 @@
+[package]
+name = "lender_deposit"
+type = "bin"
+authors = ["atreid"]
+compiler_version = ">=1.0.0"
+
+[dependencies]
+atreid_lib = { path = "../lib" }
+

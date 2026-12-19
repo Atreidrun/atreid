@@ -1,0 +1,22 @@
+[workspace]
+members = [
+  "lib",
+  "lease_open",
+  "fund",
+  "trade",
+  "claim",
+  "borrow",
+  "repay",
+  "health",
+  "withdraw",
+  "tier",
+  "operator",
+  "retire",
+  "reel",
+  "lender_deposit",
+  "lender_withdraw",
+  "handshake",
+  "storm",
+  "treaty",
+  "herd",
+]
