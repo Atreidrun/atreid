@@ -1,0 +1,7 @@
+contracts/
+**/node_modules
+**/dist
+**/.next
+.turbo
+apps/web/.vercel
+.env*

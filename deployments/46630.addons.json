@@ -1,0 +1,404 @@
+{
+  "chainId": 46630,
+  "note": "Testnet only roadmap add-ons (decisions 2026-12-11 and 2026-12-14). Separate contracts with no owner, role or upgrade path; no core contract was changed. Not part of the mainnet deploy.",
+  "deployer": "0x722452AC089d982C0ed4F649380b90a0c61Ab31C",
+  "commit": "27d34fd",
+  "contracts": {
+    "TrancheVault": {
+      "address": "0x9aeF4564543B83eD3b407b89D7A264608b7F6E91",
+      "tx": "0x5881c8ddb1367d61e22a7cf88bb70857285c43260d2c6971d5c47c9aabe92230",
+      "block": 163690290,
+      "gasUsed": 1323599,
+      "params": {
+        "seniorRateWad": "40000000000000000",
+        "minJuniorBps": 2000,
+        "seniorCap": "4000000000",
+        "juniorCap": "2000000000"
+      }
+    },
+    "RiggerPool": {
+      "address": "0xB3E16948a482Ef3D282365464099CeF3311f8F16",
+      "tx": "0x82b8ede4050ef4358f809437df35a13812e34f007f5919e42228217b360c8d9a",
+      "block": 163690304,
+      "gasUsed": 2127797,
+      "params": {
+        "reporter": "0xA2bCd4d05eD9f372af35b8345344f776079A971A",
+        "maxBackingPerLease": "1000000000",
+        "exitCooldownSeconds": 604800,
+        "reportWindowSeconds": 259200,
+        "disputeWindowSeconds": 172800
+      }
+    },
+    "BondMarket": {
+      "address": "0x479bA2d0507300f2155bDa1eE4b67A604890dD69",
+      "tx": "0x22dcfa647d568e84461a58a73b55d9bc36370ce46151a2af7eb262ba694b62c5",
+      "block": 165055329,
+      "gasUsed": 1664766,
+      "params": {
+        "minIssuerTier": 1,
+        "collateralBps": 2000,
+        "maxFace": "2000000000",
+        "saleWindowSeconds": 259200,
+        "graceSeconds": 172800,
+        "maxRateBps": 3000
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "KnotDesk": {
+      "address": "0xD0A1D8ED14365Fa7a337081d7967CeD13E3B1516",
+      "tx": "0x21b01e398aa8991ac9957f3ddcdfb7a096a7de1e3b2d1859bc489ed02b42cc4e",
+      "block": 165055338,
+      "gasUsed": 2112291,
+      "params": {
+        "minLenderTier": 1,
+        "minCollateralBps": 2500,
+        "maxLine": "2000000000",
+        "termSeconds": [
+          86400,
+          2592000
+        ],
+        "graceSeconds": 86400,
+        "proofFreshSeconds": 86400
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "MockReserveStrategy": {
+      "address": "0x1Fc864ED87681Bf4Ebe42CB2dde5779b78586237",
+      "tx": "0xbdb40258eda85786fcb641104d9e439142a5f6b65da5ac1b0fa72812c4a9b672",
+      "block": 165055346,
+      "gasUsed": 1149096,
+      "params": {
+        "rateWad": "40000000000000000",
+        "note": "MOCK_ test strategy for YieldRouter on testnet only; pays a set rate from a funded reserve"
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "YieldRouter": {
+      "address": "0x2a689Ec239b262b6a0333cD16CB8A56777c47545",
+      "tx": "0x0cd004088cc98cc5cf709338e9466d44d796f2a267a36643b155d38599e5fa76",
+      "block": 165055352,
+      "gasUsed": 1737050,
+      "params": {
+        "maxStrategyBps": 5000,
+        "lowUtilWad": "500000000000000000",
+        "highUtilWad": "800000000000000000",
+        "cap": "5000000000"
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "TideHedge": {
+      "address": "0x71fcE3054Ce229A715107Bb82A966E27596cD6C9",
+      "tx": "0xaa2910d1ac3bb2301a5812f6cc8e3b1e73ab4549a7f61808fa33d7d6432bdef8",
+      "block": 165055361,
+      "gasUsed": 2450365,
+      "params": {
+        "maxLeverage": 5,
+        "feeBps": 10,
+        "spreadBps": 10,
+        "carryBps": 1000,
+        "maintBps": 500,
+        "liqFeeBps": 100,
+        "profitCapBps": 30000,
+        "maxOiBps": 5000,
+        "lpCap": "5000000000",
+        "assets": "MOCK_NVDA, MOCK_TSLA, MOCK_AAPL (the testnet assets the core oracle prices)"
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "LanternStake": {
+      "address": "0x6B7dfCF0Ae17356a29E6b8E389FD7A22F996D9A5",
+      "tx": "0x0b5482bc10b603407d5cc63ead5059bebc63073fcbd33d14e41485cdb3e20e69",
+      "block": 165055371,
+      "gasUsed": 1352380,
+      "params": {
+        "maxStakePerMember": "2000000000",
+        "shareWindowSeconds": 86400,
+        "exitCooldownSeconds": 1209600,
+        "slashBps": 1000,
+        "bountyBps": 1000
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "AgentEquity": {
+      "address": "0xCBC2a3252a2BFe07a4EB57E5411f4dfB308241a7",
+      "tx": "0xbd64884a00668cb82c6c8350b34389a998751f08e645c69149975dd07ad20170",
+      "block": 165055376,
+      "gasUsed": 1500430,
+      "params": {
+        "minTier": 1,
+        "maxRaise": "2000000000",
+        "saleWindowSeconds": 604800,
+        "maxPledgeBps": 5000
+      },
+      "verified": "Blockscout https://explorer.testnet.chain.robinhood.com, solc v0.8.39+commit.ce47f2c8, checked 2026-12-14"
+    },
+    "HandshakeVerifier": {
+      "address": "0xa80e88d3ba36c1bcac0a89d31efd18475cb832af",
+      "tx": "0x11149b4469cdd9b91e9fc253f76febbf1c1ae0ab82c38833506a898e05a7d41a",
+      "block": 165469577,
+      "gasUsed": 3526183,
+      "addon": "agentLayer"
+    },
+    "AgentRegistry": {
+      "address": "0xac26f30ffb3fd66f04d0287e78cea61b2a86fa05",
+      "tx": "0xccac2d8110360a796ee53922957c322a76476bcede6293c8548b58f51c622e8b",
+      "block": 165469585,
+      "gasUsed": 1829551,
+      "addon": "agentLayer"
+    },
+    "CutEnforcer": {
+      "address": "0x5523342a3088f79568d781f7d97ed8c864dea524",
+      "tx": "0xd85d876353f0611e7298ed8e0dec164385dfcc9c24bc94c0e467638685e11b4c",
+      "block": 165469593,
+      "gasUsed": 290395,
+      "addon": "agentLayer"
+    },
+    "HandshakeRoster": {
+      "address": "0x46fed48e969cfcc5708a29dc28457b388972b55b",
+      "tx": "0x3a7ca98af5e5b205fb6c91e72c77632fac5ed659804dce1bcd26a5aa635cbb97",
+      "block": 165469599,
+      "gasUsed": 2776337,
+      "addon": "agentLayer"
+    },
+    "HandshakeGate": {
+      "address": "0xfb24c9901ce1e7a565bd9e964425492c4b4cb05c",
+      "tx": "0xc9024d85914e226ea37532a1e00018462ff5709a3ea1d42dfd8845d25d0789ea",
+      "block": 165469606,
+      "gasUsed": 565428,
+      "addon": "agentLayer"
+    },
+    "Logbook": {
+      "address": "0xb6d444438d09b7524a25658cdf462fa2b0edead0",
+      "tx": "0x2207916d85c3ae3720a807160250dd2011c5b671da436068d78df56a88202827",
+      "block": 165469617,
+      "gasUsed": 939338,
+      "addon": "agentLayer"
+    },
+    "StandingOrders": {
+      "address": "0xa10fb3ec0aae8d3c3c54e646d24ecd25afd19ee3",
+      "tx": "0x45d4975c905bcaa7a67519e33962d33362f479f92b01fb3cc01d4e59b4bdb552",
+      "block": 165469618,
+      "gasUsed": 1237388,
+      "addon": "agentLayer"
+    },
+    "PilotDesk": {
+      "address": "0x18a1f04d78b141aef7f75eaf4b0bf690cef847ce",
+      "tx": "0x8c8a29e815d9f4967f91a4870e5cdd0fd13818fb831bfdd591ffd5257a85492c",
+      "block": 165469628,
+      "gasUsed": 2383983,
+      "addon": "agentLayer"
+    },
+    "StormVerifier": {
+      "address": "0x9588e6cc3de16fe14ee0c0959a3a07a2ddf2beb3",
+      "tx": "0xbbedf958c6aecf9cbcabc9e5b9cc9cdda8d7faf18ce56179a8953307bf8c6870",
+      "block": 166350214,
+      "gasUsed": 3663139,
+      "addon": "stormMarket"
+    },
+    "StormDesk": {
+      "address": "0x721fc6998b448c7d23a365555465c631fc0f0aff",
+      "tx": "0x2e5aa767ac70065effa990c0b5768e87d3a9513a6c414d4068c54b4460e8ce8b",
+      "block": 166350224,
+      "gasUsed": 4291193,
+      "addon": "stormMarket"
+    },
+    "TreatyVerifier": {
+      "address": "0x58c5e418ee8fa1e08913ca5875314ad38ca1ef61",
+      "tx": "0x1f01d8c039b0eff988571816b5df5de4e5f354fbb0f191e3f07487a5d0b8ac9f",
+      "block": 166417220,
+      "gasUsed": 3526483,
+      "addon": "fleetLayer"
+    },
+    "HerdVerifier": {
+      "address": "0xd88dfb6f5a8f217bc2a0d668e5d4f56b4a118a4e",
+      "tx": "0xb987a70077da6d5a5258f98bf8765d9391a9600526f5f841b3e0d4745e3855ec",
+      "block": 166417230,
+      "gasUsed": 3498807,
+      "addon": "fleetLayer"
+    },
+    "Fleet": {
+      "address": "0xce5b7a24e0ac2a7188bb7121c6fc6b6fbcec1f4b",
+      "tx": "0x1add82ff59b8cb0f799e18c0030e51162db50917b3e33bfce0adc0000b0b0e6d",
+      "block": 166417240,
+      "gasUsed": 1617284,
+      "addon": "fleetLayer"
+    },
+    "TreatyDesk": {
+      "address": "0x5ef27a8ea4346a2b9f039025014eda96019e79e9",
+      "tx": "0x83fcd46907b6b0b28571dad693407e042c7cc29c5ed52dbb3ebfc262715048da",
+      "block": 166417246,
+      "gasUsed": 1642936,
+      "addon": "fleetLayer"
+    },
+    "HerdGuard": {
+      "address": "0x09b3f04295802d41096e3805ea3730373ddebdd2",
+      "tx": "0x7df3f1d710063c5b34b32df1b7361d21eb9b4ffc88caa6987202f2242e482ee5",
+      "block": 166417255,
+      "gasUsed": 3054344,
+      "addon": "fleetLayer"
+    }
+  },
+  "broadcast": [
+    "contracts/broadcast/DeployAddons.s.sol/46630/run-latest.json",
+    "contracts/broadcast/DeployMoreAddons.s.sol/46630/run-latest.json"
+  ],
+  "moreAddonsDeploy": {
+    "script": "contracts/script/DeployMoreAddons.s.sol",
+    "date": "2026-12-14",
+    "deployerNonces": [
+      215,
+      221
+    ],
+    "fromBlock": 165055329
+  },
+  "agentLayer": {
+    "note": "Agent layer (docs/19, decision 2026-12-15): Universal Cut, Harbor Pilot, Standing Orders, Proof Handshake, Logbook, Bulkheads. Testnet only, separate contracts with no owner, role or upgrade path; no core contract or existing circuit changed.",
+    "commit": "6917d5d-dirty",
+    "deployedAt": "2026-12-15T11:17:11.487Z",
+    "fromBlock": 165469577,
+    "handshakeVkHash": "0x21c86e9865ea54b10e7729200d18d66e38244d84615e5237e2468984d3dd6e5e",
+    "contracts": {
+      "HandshakeVerifier": {
+        "address": "0xa80e88d3ba36c1bcac0a89d31efd18475cb832af",
+        "tx": "0x11149b4469cdd9b91e9fc253f76febbf1c1ae0ab82c38833506a898e05a7d41a",
+        "block": 165469577,
+        "gasUsed": 3526183
+      },
+      "AgentRegistry": {
+        "address": "0xac26f30ffb3fd66f04d0287e78cea61b2a86fa05",
+        "tx": "0xccac2d8110360a796ee53922957c322a76476bcede6293c8548b58f51c622e8b",
+        "block": 165469585,
+        "gasUsed": 1829551
+      },
+      "CutEnforcer": {
+        "address": "0x5523342a3088f79568d781f7d97ed8c864dea524",
+        "tx": "0xd85d876353f0611e7298ed8e0dec164385dfcc9c24bc94c0e467638685e11b4c",
+        "block": 165469593,
+        "gasUsed": 290395
+      },
+      "HandshakeRoster": {
+        "address": "0x46fed48e969cfcc5708a29dc28457b388972b55b",
+        "tx": "0x3a7ca98af5e5b205fb6c91e72c77632fac5ed659804dce1bcd26a5aa635cbb97",
+        "block": 165469599,
+        "gasUsed": 2776337
+      },
+      "HandshakeGate": {
+        "address": "0xfb24c9901ce1e7a565bd9e964425492c4b4cb05c",
+        "tx": "0xc9024d85914e226ea37532a1e00018462ff5709a3ea1d42dfd8845d25d0789ea",
+        "block": 165469606,
+        "gasUsed": 565428
+      },
+      "Logbook": {
+        "address": "0xb6d444438d09b7524a25658cdf462fa2b0edead0",
+        "tx": "0x2207916d85c3ae3720a807160250dd2011c5b671da436068d78df56a88202827",
+        "block": 165469617,
+        "gasUsed": 939338
+      },
+      "StandingOrders": {
+        "address": "0xa10fb3ec0aae8d3c3c54e646d24ecd25afd19ee3",
+        "tx": "0x45d4975c905bcaa7a67519e33962d33362f479f92b01fb3cc01d4e59b4bdb552",
+        "block": 165469618,
+        "gasUsed": 1237388
+      },
+      "PilotDesk": {
+        "address": "0x18a1f04d78b141aef7f75eaf4b0bf690cef847ce",
+        "tx": "0x8c8a29e815d9f4967f91a4870e5cdd0fd13818fb831bfdd591ffd5257a85492c",
+        "block": 165469628,
+        "gasUsed": 2383983
+      }
+    },
+    "setup": {
+      "date": "2026-12-15",
+      "owner": "0x1acBC6c09F7d70c239C6b1F28696e1a6189De61a",
+      "agents": {
+        "tide-keeper": {
+          "address": "0xB4a219F59b678CbA8633b5E461353Bbb0cCa90eb",
+          "leaseId": 1
+        },
+        "mean-reverter": {
+          "address": "0xDB8C47656615526D4e9F43Ba2Bb42ed945A26d8E",
+          "leaseId": 2
+        },
+        "index-weaver": {
+          "address": "0xd6b617Aa8e75B00c75822FC86dd4db9075C93280",
+          "leaseId": 3
+        }
+      },
+      "pilot": {
+        "address": "0x33833329faeC06e5e9BF632968DA188715Ae7a45",
+        "bondUsdg": 25,
+        "feeUsdg": 0.1,
+        "appointedFor": "tide-keeper",
+        "budgetUsdg": 1,
+        "appointTx": "0x18591eba3a8e72b185a202d861fd50822d1753086759adca83e2db8318a09eb1"
+      },
+      "compartment": {
+        "address": "0xa9AA3f1e1d5C1Ae16f47A3D2e881E3b8bBF852e8",
+        "parent": "index-weaver",
+        "tx": "0x9483b7ae50b7672f535f8c937d9be898b02f237ab945c0a61ab8eb5898c3ce65"
+      },
+      "demoCutTx": "0x22af369b1d4063c8d381e419fe182ed430a5bd8cb2aabf9921be997e8a8ee9aa"
+    }
+  },
+  "stormMarket": {
+    "note": "Storm Market (docs/20 section 2). Testnet only, no owner, role or upgrade path; no core contract changed.",
+    "commit": "47101ea",
+    "deployedAt": "2026-12-18T10:03:32.020Z",
+    "feeUsdg": "500000",
+    "stormVkHash": "0x2a11c6fa822c048a4ca7279233604b13d674d06f8b0c7ee09f6173ce456bf6e6",
+    "contracts": {
+      "StormVerifier": {
+        "address": "0x9588e6cc3de16fe14ee0c0959a3a07a2ddf2beb3",
+        "tx": "0xbbedf958c6aecf9cbcabc9e5b9cc9cdda8d7faf18ce56179a8953307bf8c6870",
+        "block": 166350214,
+        "gasUsed": 3663139
+      },
+      "StormDesk": {
+        "address": "0x721fc6998b448c7d23a365555465c631fc0f0aff",
+        "tx": "0x2e5aa767ac70065effa990c0b5768e87d3a9513a6c414d4068c54b4460e8ce8b",
+        "block": 166350224,
+        "gasUsed": 4291193
+      }
+    }
+  },
+  "fleetLayer": {
+    "note": "Evolving Fleet, Machine Treaties and Herd Immunity (docs/21). Testnet only, no owner, role or upgrade path; no core contract changed.",
+    "commit": "a08c4ee",
+    "deployedAt": "2026-12-18T13:31:23.539Z",
+    "maxBondUsdg": "100000000",
+    "treatyVkHash": "0x023437494a95cb16154c41de01b648a2d1377dd7e81c0913b7c1bfd475cc050c",
+    "herdVkHash": "0x0ae4a81a6566040b8e4740bc18213dcda6c4c00812c9c24860354dfe67718def",
+    "contracts": {
+      "TreatyVerifier": {
+        "address": "0x58c5e418ee8fa1e08913ca5875314ad38ca1ef61",
+        "tx": "0x1f01d8c039b0eff988571816b5df5de4e5f354fbb0f191e3f07487a5d0b8ac9f",
+        "block": 166417220,
+        "gasUsed": 3526483
+      },
+      "HerdVerifier": {
+        "address": "0xd88dfb6f5a8f217bc2a0d668e5d4f56b4a118a4e",
+        "tx": "0xb987a70077da6d5a5258f98bf8765d9391a9600526f5f841b3e0d4745e3855ec",
+        "block": 166417230,
+        "gasUsed": 3498807
+      },
+      "Fleet": {
+        "address": "0xce5b7a24e0ac2a7188bb7121c6fc6b6fbcec1f4b",
+        "tx": "0x1add82ff59b8cb0f799e18c0030e51162db50917b3e33bfce0adc0000b0b0e6d",
+        "block": 166417240,
+        "gasUsed": 1617284
+      },
+      "TreatyDesk": {
+        "address": "0x5ef27a8ea4346a2b9f039025014eda96019e79e9",
+        "tx": "0x83fcd46907b6b0b28571dad693407e042c7cc29c5ed52dbb3ebfc262715048da",
+        "block": 166417246,
+        "gasUsed": 1642936
+      },
+      "HerdGuard": {
+        "address": "0x09b3f04295802d41096e3805ea3730373ddebdd2",
+        "tx": "0x7df3f1d710063c5b34b32df1b7361d21eb9b4ffc88caa6987202f2242e482ee5",
+        "block": 166417255,
+        "gasUsed": 3054344
+      }
+    }
+  }
+}

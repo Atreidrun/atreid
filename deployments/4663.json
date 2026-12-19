@@ -1,0 +1,491 @@
+{
+  "chainId": 4663,
+  "status": "not deployed",
+  "note": "Prepared before deploy: third party addresses with their verification evidence, the planned roles and the circuit artifacts the verifiers come from. run-mainnet.sh adds contracts, verifiers, deploy block and transaction hashes.",
+  "deployedAt": null,
+  "deployBlock": null,
+  "deployer": "0x722452AC089d982C0ed4F649380b90a0c61Ab31C",
+  "contracts": {},
+  "addons": {
+    "status": "planned",
+    "decision": "Decision 2026-12-14: all eight add-ons go live at launch, next to the core.",
+    "script": "contracts/script/DeployAddonsMainnet.s.sol (caps fixed in the constructors), run by ops/deploy-ci/addons-mainnet.sh after the core job; VerifyAddons must pass.",
+    "contracts": [
+      "TrancheVault",
+      "RiggerPool",
+      "BondMarket",
+      "KnotDesk",
+      "ReserveStrategy",
+      "YieldRouter",
+      "TideHedge",
+      "LanternStake",
+      "AgentEquity"
+    ],
+    "hedgeAssets": [
+      "NVDA",
+      "TSLA",
+      "AAPL",
+      "MSFT",
+      "AMZN",
+      "META",
+      "SPY",
+      "QQQ"
+    ],
+    "rehearsal": "2026-12-14 on a fresh mainnet fork: 9 contracts, 15,823,106 gas, VerifyAddons pass",
+    "record": "deployments/4663.addons.json, written by the job"
+  },
+  "verifiers": {},
+  "roles": {
+    "timelock": null,
+    "minDelay": 172800,
+    "admin": "0xB9Ae4377b5DF37CE20f19eC5ef9c3Bf0C8DC0e30",
+    "guardian": "0xcE6aF4bA74cee8713EC34cB9840a419f256826E0",
+    "keeper": "0xA2bCd4d05eD9f372af35b8345344f776079A971A",
+    "note": "admin and guardian are confirmed before the deploy (docs/13 section 7 point 5)"
+  },
+  "thirdParty": {
+    "USDG": {
+      "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "source": "https://docs.robinhood.com/chain/contracts (checked 2026-11-27; onchain: USDG, 6 decimals)",
+      "checked": "2026-12-12",
+      "onchain": {
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "decimals": 6,
+        "totalSupply": "650853000930765"
+      }
+    },
+    "UniswapV3Factory": {
+      "address": "0x1f7d7550b1b028f7571e69a784071f0205fd2efa",
+      "source": "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-robinhood-chain-deployments (UniswapV3Factory, SwapRouter02, QuoterV2; checked 2026-11-28; router bytecode has exactInputSingle 0x04e45aaf, not the v1 0x414bf389)",
+      "checked": "2026-12-12",
+      "pass": true
+    },
+    "SwapRouter02": {
+      "address": "0xcaf681a66d020601342297493863e78c959e5cb2",
+      "source": "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-robinhood-chain-deployments (UniswapV3Factory, SwapRouter02, QuoterV2; checked 2026-11-28; router bytecode has exactInputSingle 0x04e45aaf, not the v1 0x414bf389)",
+      "note": "exactInputSingle 0x04e45aaf; real swaps through UniswapV3Adapter in contracts/test/fork on 2026-12-12"
+    },
+    "QuoterV2": {
+      "address": "0x33e885ed0ec9bf04ecfb19341582aadcb4c8a9e7",
+      "source": "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-robinhood-chain-deployments (UniswapV3Factory, SwapRouter02, QuoterV2; checked 2026-11-28; router bytecode has exactInputSingle 0x04e45aaf, not the v1 0x414bf389)"
+    },
+    "assets": [
+      {
+        "ticker": "NVDA",
+        "token": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+        "feed": "0x379EC4f7C378F34a1B47E4F3cbeBCbAC3E8E9F15",
+        "pool": "0xd4EB21209C4D6093f80B5b84f5C45cc093EA14a3",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "NVDA",
+          "decimals": 18,
+          "feedDescription": "RHNVDA / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "1558975",
+          "gapBpsDeepest": 17
+        }
+      },
+      {
+        "ticker": "TSLA",
+        "token": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+        "feed": "0x4A1166a659A55625345e9515b32adECea5547C38",
+        "pool": "0xf4ACdAEEB7022862A763C9B1B885e11191c889E3",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "TSLA",
+          "decimals": 18,
+          "feedDescription": "RHTSLA / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "378185",
+          "gapBpsDeepest": 27
+        }
+      },
+      {
+        "ticker": "AAPL",
+        "token": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+        "feed": "0x6B22A786bAa607d76728168703a39Ea9C99f2cD0",
+        "pool": "0xAae0d815EE56e4092a5E5C2911E676Fea50B2d6D",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "AAPL",
+          "decimals": 18,
+          "feedDescription": "Robinhood AAPL / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "86761",
+          "gapBpsDeepest": 37
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "token": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
+        "feed": "0x45C3C877C15E6BA2EBB19eA114Ea508d14C1Af2E",
+        "pool": "0xeb60bCD1D920ad6E102690CCFC6fB488899E1510",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "MSFT",
+          "decimals": 18,
+          "feedDescription": "RHMSFT / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "212011",
+          "gapBpsDeepest": 5
+        }
+      },
+      {
+        "ticker": "SPY",
+        "token": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
+        "feed": "0x319724394D3A0e3669269846abE664Cd621f9f6A",
+        "pool": "0xa7Bb1AC63BBaB0C44316E6c8C455213441689167",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "SPY",
+          "decimals": 18,
+          "feedDescription": "RHSPY / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "60246",
+          "gapBpsDeepest": 4
+        }
+      },
+      {
+        "ticker": "QQQ",
+        "token": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
+        "feed": "0x80901d846d5D7B030F26B480776EE3b29374C2ae",
+        "pool": "0xD60A5d14dB690B7Afad71F76B108071D7175597d",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Standard Proxy), checked 2026-12-01",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "QQQ",
+          "decimals": 18,
+          "feedDescription": "Robinhood QQQ / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "1109576",
+          "gapBpsDeepest": 39
+        }
+      },
+      {
+        "ticker": "SPCX",
+        "token": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+        "feed": "0xB265810950ba6c5C0Ff821c9963014a56fD8Bffb",
+        "pool": "0xc61284332117c3FB23A2A56cceFFD07F7aF60029",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood SPCX / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "SPCX",
+          "decimals": 18,
+          "feedDescription": "Robinhood SPCX / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "1177222",
+          "gapBpsDeepest": 16
+        }
+      },
+      {
+        "ticker": "INTC",
+        "token": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
+        "feed": "0x3f390C5C24628Ac7C489515402235FeAD71D1913",
+        "pool": "0x2e5a92f5013a64661A49312111be2e8aBd33F56a",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood INTC / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "INTC",
+          "decimals": 18,
+          "feedDescription": "RHINTC / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "115583",
+          "gapBpsDeepest": 3
+        }
+      },
+      {
+        "ticker": "META",
+        "token": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+        "feed": "0x7C38C00C30BEe9378381E7B6135d7283356D71b1",
+        "pool": "0x107a7Cb40d8665360ba10E59471Af06150A50922",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood META / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "META",
+          "decimals": 18,
+          "feedDescription": "Robinhood META / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "123098",
+          "gapBpsDeepest": 32
+        }
+      },
+      {
+        "ticker": "AMZN",
+        "token": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
+        "feed": "0xD5a1508ceD74c084eBf3cBe853e2C968fB2a651C",
+        "pool": "0x8AC92DA74AB5F3b1d024Dc1943Ad7e15Dc4179Ef",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood AMZN / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "AMZN",
+          "decimals": 18,
+          "feedDescription": "Robinhood AMZN / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "536524",
+          "gapBpsDeepest": 2
+        }
+      },
+      {
+        "ticker": "CRCL",
+        "token": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+        "feed": "0x6652eDf64bA3731C4F2D3ce821A0Fb1f1f6b482a",
+        "pool": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood CRCL / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "CRCL",
+          "decimals": 18,
+          "feedDescription": "Robinhood CRCL / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "1709256",
+          "gapBpsDeepest": 86
+        }
+      },
+      {
+        "ticker": "GOOGL",
+        "token": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+        "feed": "0xF6f373a037c30F0e5010d854385cA89185AE638b",
+        "pool": "0x34D0dC122CF9A8Eb296fC5e0D3A233625D7d19b7",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood GOOGL / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "GOOGL",
+          "decimals": 18,
+          "feedDescription": "Robinhood GOOGL / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "484831",
+          "gapBpsDeepest": 30
+        }
+      },
+      {
+        "ticker": "BABA",
+        "token": "0xad25Ac6C84D497db898fa1E8387bf6Af3532a1c4",
+        "feed": "0x62Cc8F9b5f56a33c9C8A60c8B92779f523c4E984",
+        "pool": "0xa57ab582b310dd6f9e934EA1EEEa152741545E6A",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood BABA / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "BABA",
+          "decimals": 18,
+          "feedDescription": "Robinhood BABA / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "17602",
+          "gapBpsDeepest": 48
+        }
+      },
+      {
+        "ticker": "PLTR",
+        "token": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
+        "feed": "0x820ABedFF239034956B7A9d2F0a331f9F075eB4c",
+        "pool": "0x851680416A4f4E1c463d45171d61ACDdBc8554c0",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood PLTR / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "PLTR",
+          "decimals": 18,
+          "feedDescription": "Robinhood PLTR / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "63311",
+          "gapBpsDeepest": 22
+        }
+      },
+      {
+        "ticker": "MU",
+        "token": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
+        "feed": "0x425EEFdCf05ed6526C3cE61Af99429A228a6d596",
+        "pool": "0xd057B1Bc54917855BBee58eAd58647f47caB35E5",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood MU / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "MU",
+          "decimals": 18,
+          "feedDescription": "RHMU / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "903048",
+          "gapBpsDeepest": 20
+        }
+      },
+      {
+        "ticker": "AMD",
+        "token": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+        "feed": "0x943A29E7ae51A4798823ca9eEd2ed533B2A22C72",
+        "pool": "0x48D284A2A4d3DC1b3Da08231Fe44317e7e7Aa51f",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood AMD / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "AMD",
+          "decimals": 18,
+          "feedDescription": "RHAMD / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "116598",
+          "gapBpsDeepest": 7
+        }
+      },
+      {
+        "ticker": "USO",
+        "token": "0xa30FA36Db767ad9eD3f7a60fC79526fB4d56D344",
+        "feed": "0x75a9c76Ef439e2C7c2E5a34Ab105EcFe3766431c",
+        "pool": "0x02175608F1b5E6b5ed221cCFdC7Be197D111D915",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood USO / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "USO",
+          "decimals": 18,
+          "feedDescription": "RHUSO / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "1146880",
+          "gapBpsDeepest": 0
+        }
+      },
+      {
+        "ticker": "COIN",
+        "token": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+        "feed": "0xA3a468A452940B7D6b69991207B508c609a98Ef2",
+        "pool": "0x3a6eC0aa6C702323414d449B5F60f4B742A82dED",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood COIN / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "COIN",
+          "decimals": 18,
+          "feedDescription": "Robinhood COIN / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "55325",
+          "gapBpsDeepest": 97
+        }
+      },
+      {
+        "ticker": "GME",
+        "token": "0x1b0E319c6A659F002271B69dB8A7df2F911c153E",
+        "feed": "0x27C71df6A64fB476468EdF256CF72c038baB5B67",
+        "pool": "0xE2b46c905E12Ab8E2f864e4821a4325884C1B126",
+        "poolFee": 500,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood GME / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "GME",
+          "decimals": 18,
+          "feedDescription": "Robinhood GME / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "27263",
+          "gapBpsDeepest": 2
+        }
+      },
+      {
+        "ticker": "SLV",
+        "token": "0x411eFb0E7f985935DAec3D4C3ebaEa0d0AD7D89f",
+        "feed": "0x209b73908e92Ae021826eD79609845451Ecba2ce",
+        "pool": "0x8cB787e6c315D464775289BaD00FDD67d53Ecb3D",
+        "poolFee": 3000,
+        "source": "token: https://api.robinhood.com/rhj/assets (linked from docs.robinhood.com/chain/stock-tokens), feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (Robinhood SLV / USD, Standard Proxy), checked 2026-12-03",
+        "checked": "2026-12-12",
+        "onchain": {
+          "symbol": "SLV",
+          "decimals": 18,
+          "feedDescription": "Robinhood SLV / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "176555",
+          "gapBpsDeepest": 15
+        }
+      },
+      {
+        "ticker": "WETH",
+        "class": "crypto",
+        "token": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+        "feed": "0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9",
+        "pool": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca",
+        "poolFee": 100,
+        "source": "token: https://docs.robinhood.com/chain/contracts (WETH) and https://docs.robinhood.com/chain/protocol-contracts (L2 Weth); feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (ETH / USD, risk tier low, data https://reference-data-directory.vercel.app/feeds-robinhood-mainnet.json), checked 2026-12-14",
+        "checked": "2026-12-14",
+        "onchain": {
+          "symbol": "WETH",
+          "decimals": 18,
+          "feedDescription": "ETH / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "7831335",
+          "gapBpsDeepest": 31
+        }
+      },
+      {
+        "ticker": "cbBTC",
+        "class": "crypto",
+        "token": "0xCEC185eB182c47d1bA1EFc84e6959e18cd620Be4",
+        "feed": "0x0009cD492adf8167f9eEBf1293556A673530a21a",
+        "pool": "0x9664D869540E9D0a76f12C6623946C6D5d201e09",
+        "poolFee": 500,
+        "source": "token: https://docs.chain.link/ccip/directory/mainnet/token/cbBTC (Robinhood Chain, BurnMint; Coinbase moves cbBTC across chains only through CCIP); feed: https://docs.chain.link/data-feeds/price-feeds/addresses?network=robinhood (CBBTC / USD, risk tier low), checked 2026-12-14",
+        "checked": "2026-12-14",
+        "onchain": {
+          "symbol": "cbBTC",
+          "decimals": 8,
+          "feedDescription": "CBBTC / USD",
+          "feedDecimals": 8,
+          "poolDepthUsd": "151476",
+          "gapBpsDeepest": 24
+        }
+      }
+    ],
+    "stockTokensSource": "Official list https://api.robinhood.com/rhj/assets and Chainlink feed directory, checked 2026-12-01. Chainlink: the feed already includes uiMultiplier (Total Return Value), so multiplierMode must be 0.",
+    "evidence": "ops/out/chain-facts-4663.json; contracts/test/fork/MainnetFork.t.sol (checked 2026-12-12); crypto (WETH, cbBTC): ops/out/chain-facts-4663.json and MainnetFork.t.sol on 2026-12-14 (checked 2026-12-14)"
+  },
+  "circuits": {
+    "noir": "1.0.0",
+    "bb": "5.3.0",
+    "artifacts": {
+      "borrow": "sha256:696111f93497c01e8a30f0ee934872b5ae27e1c89015f884c8b1af53726ac3d3",
+      "claim": "sha256:772756a3d0401ddaef3a2034fec48c2e03cb268f1646028c0595c725b9275010",
+      "fund": "sha256:f95e7e8ff5bc6bb901714f1eae97f395886f4f2868460eb55e85976da012cd26",
+      "health": "sha256:9de6e96e077e2ff76baf8bbcd69761a7ae477fc915d977bbe6a77e1e8e89af5b",
+      "lease_open": "sha256:4b9b3fc77340d64e53c0066eeb2d84ac53efe2e604eca573c962529de4435cd0",
+      "lender_deposit": "sha256:19a7133ff2bad7318cfbcddd51435d89ae60259a651356708ea5747807a1c5c8",
+      "lender_withdraw": "sha256:38e4fe9705b32f8510a13a602011a8a4c1bba8cdb59f9ed5e648890dc7c53534",
+      "operator": "sha256:5fc20d02ccdabc2b2e611a414c0b6f45f64d7a28e85dc254c1739b53435a99ac",
+      "reel": "sha256:b574adba57801e39004046c2f8b3711bcb33215e32d5fcbe2da3b4a6936215c9",
+      "repay": "sha256:2a14a51592c392853f208474db1297e9b92ab72364c8acced973cee8750fe1bc",
+      "retire": "sha256:12f0f1635cfe57d18f821bbe89e66093d852e5b45beb87cb91f160faa6b840c3",
+      "tier": "sha256:2ca113418ddce404a0c1981b0c6ff305e9cc7550a0dff7900d6816b23be564a7",
+      "trade": "sha256:02b3c038ef72aec2744fbecd4679c21f3d94620e7940a3e24c737068c14f9cea",
+      "withdraw": "sha256:67ddf157ea961b499fa24794bdf6ece955ea83cacaa5f01d0ca25da0ed350d4c"
+    },
+    "verificationKeyHashes": {
+      "borrow": "0x067e1c945f72be2f828da65defa569e7cf5898e933aef89213c976867a62af5e",
+      "claim": "0x13f92b8d4861dc42c8a1f40f51f4d909f321dfed21902ab2026716d01dd7af5a",
+      "fund": "0x22fcba5b3292fcff49540da34ac1e5aa5b207c4711be7ea064fcd6e16a80e19d",
+      "health": "0x1631e543e1f5946485506a10d634af38daf32984e9577ca6d37d67065f9c63b8",
+      "lease_open": "0x24e5c3df30ba2591472bcbd33093ff5567b0e31fbee5a8fab4b9669c2399b908",
+      "lender_deposit": "0x0dcb9f4db2c3637382fa256cb899148802b9cb34f92ec356ecdadcbfdb0b30aa",
+      "lender_withdraw": "0x0f3966cf5cb9bf1f01cb307d1840634a759955b3677aea945d366df7c21f359c",
+      "operator": "0x245994ccf7d7cf726fc95dad794043ee3cef8954630817a330024ccc3ed561a2",
+      "reel": "0x2e783f5db3a9ec418419da018a77ee7923f40314827e413d7872bcbf84d26454",
+      "repay": "0x1f569da0b0308d96101b6bfcf38d2e08e4ce91a7c5275b050655093f1982af61",
+      "retire": "0x066e71f26bdb2f5f07dbffae5045ffdc2ab983835e7dc65de9aaef744181cff4",
+      "tier": "0x09fd04bab9e939bb257b3fd00c4931d76262f921370e7186002d4d36266baf23",
+      "trade": "0x1832289694cf6418501a870afb62cfebfcf595d4b8bffc1d7b1a19bde5e3c609",
+      "withdraw": "0x01962e6da204bb4486e6d821b253c82f7320ad6091df55240e4f2b01ceca29f9"
+    }
+  },
+  "config": "deployments/config/4663.json"
+}

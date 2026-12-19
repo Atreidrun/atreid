@@ -1,0 +1,6351 @@
+{
+  "chainId": 4663,
+  "block": 137889801,
+  "generatedAt": "2026-12-14T13:40:48.116Z",
+  "ethUsd": "1447966081350000000000",
+  "ethUsdUpdatedAt": 1797248595,
+  "rules": {
+    "minDepthUsd": "10000",
+    "maxGapBps": 500,
+    "feedTiers": [
+      "low",
+      "medium"
+    ],
+    "source": "docs/03 section 3"
+  },
+  "counted": {
+    "pools": 448205,
+    "deepPools": 750,
+    "tokens": 667
+  },
+  "sources": {
+    "usdg": "candidates.json",
+    "weth": "https://docs.robinhood.com/chain/contracts (WETH) and /chain/protocol-contracts (L2 Weth), checked 2026-12-14",
+    "feeds": "https://reference-data-directory.vercel.app/feeds-robinhood-mainnet.json",
+    "factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA"
+  },
+  "tokens": [
+    {
+      "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "symbol": "WETH",
+      "name": "WETH",
+      "decimals": 18,
+      "class": "crypto",
+      "listed": true,
+      "officialSource": "https://docs.robinhood.com/chain/contracts (WETH) and /chain/protocol-contracts (L2 Weth), checked 2026-12-14",
+      "feed": {
+        "name": "ETH / USD",
+        "proxy": "0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9",
+        "tier": "low",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Crypto",
+        "answerUsd": "1447966081350000000000",
+        "updatedAt": 1797248595
+      },
+      "priceUsd": "1447966081350000000000",
+      "depthUsd": "9299859748043455110137341",
+      "usdgDepthUsd": "7851581068345479387127076",
+      "pools": [
+        {
+          "pool": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca",
+          "quote": "USDG",
+          "fee": 100,
+          "depthUsd": "7851581068345479387127076",
+          "priceUsd": "1452072072000000000000",
+          "createdBlock": 1506281
+        },
+        {
+          "pool": "0xa9188730Fe85Be88ad499D7d52B099e800fB0334",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "735195904799182096567765",
+          "priceUsd": "1450164545000000000000",
+          "createdBlock": 50716
+        },
+        {
+          "pool": "0x69BfaF19C9f377BB306a89aEd9F6B07e2c1a8d9a",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "682324433584867910168526",
+          "priceUsd": "1452198799000000000000",
+          "createdBlock": 169464
+        },
+        {
+          "pool": "0x5f009E071F07e92B6C624e83F52F17bBDa34680D",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "30758341313925716273974",
+          "priceUsd": "1458218546000000000000",
+          "createdBlock": 889049
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 28,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+      "symbol": "NVDA",
+      "name": "NVIDIA • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (NVIDIA • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood NVDA / USD",
+        "proxy": "0x379EC4f7C378F34a1B47E4F3cbeBCbAC3E8E9F15",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "127374259310000000000",
+        "updatedAt": 1797251691
+      },
+      "priceUsd": "127374259310000000000",
+      "depthUsd": "4056316497094051047330153",
+      "usdgDepthUsd": "1562231973731189870383538",
+      "pools": [
+        {
+          "pool": "0xd4EB21209C4D6093f80B5b84f5C45cc093EA14a3",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "1562231973731189870383538",
+          "priceUsd": "127613086048443836879",
+          "createdBlock": 15511376
+        },
+        {
+          "pool": "0x62AB521f71431f78ac374CdbadC6cda3c8916b6C",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "1422971206412281722403845",
+          "priceUsd": "127220440858591055008",
+          "createdBlock": 18222435
+        },
+        {
+          "pool": "0xC0Be1cb0f674D9737C72B2A63fC542361185b807",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "781930142437511915308729",
+          "priceUsd": "127334976391226954548",
+          "createdBlock": 15500250
+        },
+        {
+          "pool": "0xB944cec30Bd4175855215D767ADC81F39e5f7E2B",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "177742883553701477805736",
+          "priceUsd": "127511203209476879513",
+          "createdBlock": 7923871
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 18,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+      "symbol": "SPCX",
+      "name": "Space Exploration Technologies Corp. Class A Com",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Space Exploration Technologies Corp. Class A Common Stock • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood SPCX / USD",
+        "proxy": "0xB265810950ba6c5C0Ff821c9963014a56fD8Bffb",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "144270000000000000000",
+        "updatedAt": 1797255157
+      },
+      "priceUsd": "144270000000000000000",
+      "depthUsd": "2608714202732499301269326",
+      "usdgDepthUsd": "1202694477839581354423468",
+      "pools": [
+        {
+          "pool": "0xc61284332117c3FB23A2A56cceFFD07F7aF60029",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "1202694477839581354423468",
+          "priceUsd": "144782373000000000000",
+          "createdBlock": 17268377
+        },
+        {
+          "pool": "0xEb07d9587eFD1778dFb9c385Ec43EF6d5F9fE401",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "923545129582884257426262",
+          "priceUsd": "144450469000000000000",
+          "createdBlock": 4197778
+        },
+        {
+          "pool": "0xC3c9F0171490Ef0F4536fe493F3b0EbB5ee0CB5e",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "482474595310033689419596",
+          "priceUsd": "144348172568941637220",
+          "createdBlock": 14621893
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 35,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x7EcCefCDf7C2946E80F184e52613f0305B4ffcB8",
+      "symbol": "VND",
+      "name": "Vietnamese dong",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "38333415785339",
+      "depthUsd": "2597623159282967275706391",
+      "usdgDepthUsd": "2597623159282967275706391",
+      "pools": [
+        {
+          "pool": "0x4bC262d8262F9347Eb5e2Dae8034a1c4F60828b8",
+          "quote": "USDG",
+          "fee": 100,
+          "depthUsd": "2597623159282967275706391",
+          "priceUsd": "38333415785339",
+          "createdBlock": 136427956
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x39dBED3a2bd333467115dE45665cC57F813C4571",
+      "symbol": "PONS",
+      "name": "Pons",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "142007395297114637",
+      "depthUsd": "2207870042726800346980007",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x10CC6BD38112cAc182db90B6a71d8Bb5939526bA",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "1487642040613879481466365",
+          "priceUsd": "142007395297114637",
+          "createdBlock": 8963150
+        },
+        {
+          "pool": "0xEd50bDeeA8aDC232f159486192a4157281D722ff",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "674798728188134299453923",
+          "priceUsd": "142960266825922545",
+          "createdBlock": 11371839
+        },
+        {
+          "pool": "0x7A192E71564ec66eE0763e328a3Ac274942dE4e1",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "45429273924786566059719",
+          "priceUsd": "142249000000000000",
+          "createdBlock": 11641804
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC9a981FEE1F9DEc688bb123ccDeCc63D0deBFC4e",
+      "symbol": "GLD",
+      "name": "SPDR Gold Trust • Robinhood Token",
+      "decimals": 18,
+      "class": "etf",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (SPDR Gold Trust • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "GLD / USD",
+        "proxy": "0x470A51258068043bd43dC0a56245625C9fE86eB0",
+        "tier": "new",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Crypto",
+        "answerUsd": "339521985260000000000",
+        "updatedAt": 1797252594
+      },
+      "priceUsd": "339521985260000000000",
+      "depthUsd": "1919650755045596798311440",
+      "usdgDepthUsd": "1539108812569689261030889",
+      "pools": [
+        {
+          "pool": "0x7A6A053eCCf1446A2633E05aA6D40D09381997ec",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "1539108812569689261030889",
+          "priceUsd": "339260595386044214972",
+          "createdBlock": 42412433
+        },
+        {
+          "pool": "0xBA2f1ed4cEB2169D538d1e614D847E83C5A55913",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "220898464998150025480877",
+          "priceUsd": "339645911925476919352",
+          "createdBlock": 46656024
+        },
+        {
+          "pool": "0x26250bA84465454bc731F710E46F1f32b167d66B",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "93285147017632875793421",
+          "priceUsd": "338591824655092063990",
+          "createdBlock": 52978299
+        },
+        {
+          "pool": "0x98996e833EA35EC17c3645Ca7b6Dd40d188564C4",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "56686849011615662530470",
+          "priceUsd": "336512162450536223503",
+          "createdBlock": 39267410
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 7,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373",
+      "symbol": "ANT",
+      "name": "Anthropic, PBC Class A Common Stock • Robinhood ",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Anthropic, PBC Class A Common Stock • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "ANT / USD",
+        "proxy": "0x2CE18e8D24018b6d25FD8d920FB4A9915f3a233f",
+        "tier": "low",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equities",
+        "answerUsd": "116699000000000000000",
+        "updatedAt": 1797253470
+      },
+      "priceUsd": "116699000000000000000",
+      "depthUsd": "1874964463352756434715619",
+      "usdgDepthUsd": "995950312197975116055693",
+      "pools": [
+        {
+          "pool": "0x75aE79FD767A7cC410AB4EED13f8d3498e878d6A",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "995950312197975116055693",
+          "priceUsd": "116787434590407705935",
+          "createdBlock": 116710132
+        },
+        {
+          "pool": "0x6505175bF96502FF5e453b00B4108151b6f093Ed",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "700962204327111005405331",
+          "priceUsd": "116802547453505388360",
+          "createdBlock": 119048949
+        },
+        {
+          "pool": "0x0Ff3e9A6114a1C1E7a6490a5d9bc250990046400",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "159280690971533577012785",
+          "priceUsd": "116660936907046522099",
+          "createdBlock": 118386333
+        },
+        {
+          "pool": "0x1aE25bE5c687cCB1E4510aa86F00384950Af1436",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "18771255856136736241810",
+          "priceUsd": "117477931864557586509",
+          "createdBlock": 118386465
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 7,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "symbol": "CRCL",
+      "name": "Circle Internet Group • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Circle Internet Group • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood CRCL / USD",
+        "proxy": "0x6652eDf64bA3731C4F2D3ce821A0Fb1f1f6b482a",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "44580000000000000000",
+        "updatedAt": 1797255088
+      },
+      "priceUsd": "44580000000000000000",
+      "depthUsd": "1774694763084370422887427",
+      "usdgDepthUsd": "1714063417208992066424224",
+      "pools": [
+        {
+          "pool": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "1714063417208992066424224",
+          "priceUsd": "44496999632954304044",
+          "createdBlock": 36421084
+        },
+        {
+          "pool": "0x754DdD4bF8E8635B4301a7f4Af2Ea7A82AB6cEA7",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "60631345875378356463203",
+          "priceUsd": "44372650356469971993",
+          "createdBlock": 37541063
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 18,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
+      "symbol": "CASHCAT",
+      "name": "Cash Cat",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "49759003972413181",
+      "depthUsd": "1669680565033350440744879",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xA70fc67C9F69da90B63a0e4C05D229954574E313",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "840056146768007689480856",
+          "priceUsd": "49759003972413181",
+          "createdBlock": 88836
+        },
+        {
+          "pool": "0xd42A491087a15E5afd51FEb3606066Cc152d2b09",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "803915090361616843491592",
+          "priceUsd": "50115818666315552",
+          "createdBlock": 834166
+        },
+        {
+          "pool": "0x4B0c312fFbB068F6a0bEa128759E35d94B94D0E1",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "25709327903725907772431",
+          "priceUsd": "50039000000000000",
+          "createdBlock": 981924
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x0339f5459FC690aC85F1782e15782A151b4A9E1b",
+      "symbol": "WALLET",
+      "name": "Robinhood Wallet",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "12570218681284464",
+      "depthUsd": "1300100221020403894362431",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x9501A20Bedb8beA0798FE5D4c411f5e270965D49",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "1300100221020403894362431",
+          "priceUsd": "12570218681284464",
+          "createdBlock": 5668586
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
+      "symbol": "QQQ",
+      "name": "Invesco QQQ • Robinhood Token",
+      "decimals": 18,
+      "class": "etf",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Invesco QQQ • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood QQQ / USD",
+        "proxy": "0x80901d846d5D7B030F26B480776EE3b29374C2ae",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "640691676680000000000",
+        "updatedAt": 1797243838
+      },
+      "priceUsd": "640691676680000000000",
+      "depthUsd": "1274115869105687646179473",
+      "usdgDepthUsd": "1089450524480279463375256",
+      "pools": [
+        {
+          "pool": "0xD60A5d14dB690B7Afad71F76B108071D7175597d",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "1089450524480279463375256",
+          "priceUsd": "641282251485690805041",
+          "createdBlock": 47501593
+        },
+        {
+          "pool": "0xA40D00a55d43bA2d188039DCF88bD68f4F133E78",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "154014595943594602992434",
+          "priceUsd": "640486976426841716178",
+          "createdBlock": 27939420
+        },
+        {
+          "pool": "0xEbD78dcfc8a6b3A696f1E191aD1ff321f9579f79",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "30650748681813579811783",
+          "priceUsd": "641021272605209235536",
+          "createdBlock": 1672833
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 9,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xa30FA36Db767ad9eD3f7a60fC79526fB4d56D344",
+      "symbol": "USO",
+      "name": "United States Oil Fund • Robinhood Token",
+      "decimals": 18,
+      "class": "etf",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (United States Oil Fund • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood USO / USD",
+        "proxy": "0x75a9c76Ef439e2C7c2E5a34Ab105EcFe3766431c",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "130360000000000000000",
+        "updatedAt": 1797249854
+      },
+      "priceUsd": "130360000000000000000",
+      "depthUsd": "1234471435097723373455589",
+      "usdgDepthUsd": "1124928615298330004650786",
+      "pools": [
+        {
+          "pool": "0x02175608F1b5E6b5ed221cCFdC7Be197D111D915",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "1124928615298330004650786",
+          "priceUsd": "130216285957436918769",
+          "createdBlock": 12021761
+        },
+        {
+          "pool": "0x6ED11C7DfD8e2ca5620eed29a7B9b53AE90dD0D2",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "109542819799393368804803",
+          "priceUsd": "129788999387526671420",
+          "createdBlock": 17545839
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 11,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x5Cb6F181081301b44905F3ae15419112ecaBd8A6",
+      "symbol": "PIPEDOG",
+      "name": "pipedog",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "45095656392269",
+      "depthUsd": "932362724926926979162384",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xB7f10f74B39291b9290b779978e19A7637C742D6",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "932362724926926979162384",
+          "priceUsd": "45095656392269",
+          "createdBlock": 21881211
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
+      "symbol": "MU",
+      "name": "Micron Technology • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Micron Technology • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood MU / USD",
+        "proxy": "0x425EEFdCf05ed6526C3cE61Af99429A228a6d596",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "763980131550000000000",
+        "updatedAt": 1797253774
+      },
+      "priceUsd": "763980131550000000000",
+      "depthUsd": "892094108068419689160921",
+      "usdgDepthUsd": "884681522584075877664761",
+      "pools": [
+        {
+          "pool": "0xd057B1Bc54917855BBee58eAd58647f47caB35E5",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "884681522584075877664761",
+          "priceUsd": "765060439016362930200",
+          "createdBlock": 20656675
+        },
+        {
+          "pool": "0x301F48EC369BB3bfA0bC04d44A79037aa0EE2340",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "7412585484343811496160",
+          "priceUsd": "755414598989254338232",
+          "createdBlock": 52925673
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 14,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x06aEEC38667EE26C1FEBdE6Bd35E30B49c1E7DfD",
+      "symbol": "TRX",
+      "name": "TRX",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "298401000000000000",
+      "depthUsd": "858240440165850683889001",
+      "usdgDepthUsd": "858240440165850683889001",
+      "pools": [
+        {
+          "pool": "0x8F71645FA90d00bB5c3FB4b7515a19187c39b1E5",
+          "quote": "USDG",
+          "fee": 100,
+          "depthUsd": "858240440165850683889001",
+          "priceUsd": "298401000000000000",
+          "createdBlock": 126360203
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+      "symbol": "COIN",
+      "name": "Coinbase • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Coinbase • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood COIN / USD",
+        "proxy": "0xA3a468A452940B7D6b69991207B508c609a98Ef2",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "98030000000000000000",
+        "updatedAt": 1797253802
+      },
+      "priceUsd": "98030000000000000000",
+      "depthUsd": "767082930790995416812298",
+      "usdgDepthUsd": "50593297654647433214220",
+      "pools": [
+        {
+          "pool": "0x6707aeAc7D0e519B083219d27BB427364363183A",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "716489633136347983598078",
+          "priceUsd": "98184546581055510919",
+          "createdBlock": 2238439
+        },
+        {
+          "pool": "0x3a6eC0aa6C702323414d449B5F60f4B742A82dED",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "50593297654647433214220",
+          "priceUsd": "98347649598775090081",
+          "createdBlock": 60215022
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 32,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xCEC185eB182c47d1bA1EFc84e6959e18cd620Be4",
+      "symbol": "cbBTC",
+      "name": "Coinbase Wrapped BTC",
+      "decimals": 8,
+      "class": "crypto",
+      "listed": true,
+      "officialSource": "https://docs.chain.link/ccip/directory/mainnet/token/cbBTC (Robinhood Chain, BurnMint; cbBTC crosses chains only through CCIP), checked 2026-12-14",
+      "feed": {
+        "name": "CBBTC / USD",
+        "proxy": "0x0009cD492adf8167f9eEBf1293556A673530a21a",
+        "tier": "low",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Crypto",
+        "answerUsd": "46787394974370000000000",
+        "updatedAt": 1797241000
+      },
+      "priceUsd": "46787394974370000000000",
+      "depthUsd": "762343974501564046408360",
+      "usdgDepthUsd": "151627386765546073322461",
+      "pools": [
+        {
+          "pool": "0xD30e44aaE604B42a63f6F9A8109FD0408F35b9fb",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "345205068341889411726048",
+          "priceUsd": "46681643443509535948058",
+          "createdBlock": 49261514
+        },
+        {
+          "pool": "0x934e60D1C6C34242b92159A5Bcc710FAFa50AD87",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "253990696406724659753317",
+          "priceUsd": "46742705444329199023863",
+          "createdBlock": 61203931
+        },
+        {
+          "pool": "0x9664D869540E9D0a76f12C6623946C6D5d201e09",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "151627386765546073322461",
+          "priceUsd": "46874482327540985241268",
+          "createdBlock": 48938360
+        },
+        {
+          "pool": "0x2BDA432a0bCCbFB38522824986772eDc3A569c35",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "11520822987403901606534",
+          "priceUsd": "46815734902078358103242",
+          "createdBlock": 48639844
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 18,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x2A54dBD67560DF71bb9F34fc4e548F2F9918139F",
+      "symbol": "TRX",
+      "name": "TRX",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "291100000000000000",
+      "depthUsd": "761371762055239763955672",
+      "usdgDepthUsd": "761371762055239763955672",
+      "pools": [
+        {
+          "pool": "0xedf70C35BEF2a038834d135321fd1073551E6a6E",
+          "quote": "USDG",
+          "fee": 100,
+          "depthUsd": "761371762055239763955672",
+          "priceUsd": "291100000000000000",
+          "createdBlock": 127893545
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+      "symbol": "MSTR",
+      "name": "Strategy Inc. • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Strategy Inc. • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood MSTR / USD",
+        "proxy": "0x396118bdFB181e6240E74D243F266B061c0edc3D",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "60480000000000000000",
+        "updatedAt": 1797255077
+      },
+      "priceUsd": "60480000000000000000",
+      "depthUsd": "617113572657016954040151",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x70504a6FafdbfB75fE971FAA4dD716e79aC5624c",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "511772541697535043956645",
+          "priceUsd": "60556525279590526491",
+          "createdBlock": 18305976
+        },
+        {
+          "pool": "0x17578C0e0D15da44f31677263114F71aE76653EA",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "105341030959481910083506",
+          "priceUsd": "60486996436816610868",
+          "createdBlock": 199920
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "symbol": "TSLA",
+      "name": "Tesla • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Tesla • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood TSLA / USD",
+        "proxy": "0x4A1166a659A55625345e9515b32adECea5547C38",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "355610000000000000000",
+        "updatedAt": 1797255488
+      },
+      "priceUsd": "355610000000000000000",
+      "depthUsd": "548695260666567863576168",
+      "usdgDepthUsd": "374192623018515899763917",
+      "pools": [
+        {
+          "pool": "0xf4ACdAEEB7022862A763C9B1B885e11191c889E3",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "374192623018515899763917",
+          "priceUsd": "354702663000000000000",
+          "createdBlock": 4702324
+        },
+        {
+          "pool": "0xA953CA88ff430e9487c60cA34d757414f4efdA07",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "88858912184184760715167",
+          "priceUsd": "353668083184781024523",
+          "createdBlock": 1809096
+        },
+        {
+          "pool": "0xB349FB08C2712f3A70Bad40a4d006b68d67e888b",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "85643725463867203097084",
+          "priceUsd": "353578796000000000000",
+          "createdBlock": 41480353
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 25,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xCceE82fE024c36fA15E1005edE3E9e4787e23D09",
+      "symbol": "HIMS",
+      "name": "Hims & Hers Health • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Hims & Hers Health • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "12611766336385778366",
+      "depthUsd": "532325379967800643646755",
+      "usdgDepthUsd": "92778579191053838767718",
+      "pools": [
+        {
+          "pool": "0xd10E6245961D697d975963682ECe9979E9917fBC",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "439546800776746804879037",
+          "priceUsd": "12611766336385778366",
+          "createdBlock": 56821928
+        },
+        {
+          "pool": "0xC8C90d3a1c1a24967E773ac2aD0d456BA3E31F64",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "92778579191053838767718",
+          "priceUsd": "12635834235868402280",
+          "createdBlock": 41946599
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
+      "symbol": "AMZN",
+      "name": "Amazon • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Amazon • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood AMZN / USD",
+        "proxy": "0xD5a1508ceD74c084eBf3cBe853e2C968fB2a651C",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "252716000000000000000",
+        "updatedAt": 1797250667
+      },
+      "priceUsd": "252716000000000000000",
+      "depthUsd": "521348559675862380517057",
+      "usdgDepthUsd": "521348559675862380517057",
+      "pools": [
+        {
+          "pool": "0x8AC92DA74AB5F3b1d024Dc1943Ad7e15Dc4179Ef",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "521348559675862380517057",
+          "priceUsd": "253409604000000000000",
+          "createdBlock": 15331828
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 27,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+      "symbol": "GOOGL",
+      "name": "Alphabet Class A • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Alphabet Class A • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood GOOGL (24/7)",
+        "proxy": "0x53e040D2C8c9278cBc4b702328aC652068a0E063",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equities",
+        "answerUsd": "269601163910000000000",
+        "updatedAt": 1797251463
+      },
+      "priceUsd": "269601163910000000000",
+      "depthUsd": "490480111972082416485632",
+      "usdgDepthUsd": "486356150888067973920626",
+      "pools": [
+        {
+          "pool": "0x34D0dC122CF9A8Eb296fC5e0D3A233625D7d19b7",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "486356150888067973920626",
+          "priceUsd": "269680764000000000000",
+          "createdBlock": 6425257
+        },
+        {
+          "pool": "0x8c2B4303fA0B99d07A5D3E9411497A277e65b673",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "4123961084014442565006",
+          "priceUsd": "267281642959470053472",
+          "createdBlock": 61758741
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 2,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+      "symbol": "META",
+      "name": "Meta Platforms • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Meta Platforms • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood META / USD",
+        "proxy": "0x7C38C00C30BEe9378381E7B6135d7283356D71b1",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "685236832110000000000",
+        "updatedAt": 1797239777
+      },
+      "priceUsd": "685236832110000000000",
+      "depthUsd": "434588529942985567716386",
+      "usdgDepthUsd": "141594276446381831926665",
+      "pools": [
+        {
+          "pool": "0xa4BdB396a69617eb7F70E2cc1EF526f7340b1B0d",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "171100113361629177354146",
+          "priceUsd": "682411219104877729715",
+          "createdBlock": 24774145
+        },
+        {
+          "pool": "0xBFEB2e8aDC8AD18878cB4c625e24030B9671E44D",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "141594276446381831926665",
+          "priceUsd": "683220209485412672861",
+          "createdBlock": 116699117
+        },
+        {
+          "pool": "0x107a7Cb40d8665360ba10E59471Af06150A50922",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "121894140134974558435575",
+          "priceUsd": "684762352058359200992",
+          "createdBlock": 44201893
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 29,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF Trust • Robinhood Token",
+      "decimals": 18,
+      "class": "etf",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (SPDR S&P 500 ETF Trust • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood SPY / USD",
+        "proxy": "0x319724394D3A0e3669269846abE664Cd621f9f6A",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "707408236770000000000",
+        "updatedAt": 1797244196
+      },
+      "priceUsd": "707408236770000000000",
+      "depthUsd": "421752322823625792743642",
+      "usdgDepthUsd": "57851869210371064796539",
+      "pools": [
+        {
+          "pool": "0xDDCBBa3666f578E3F09516f21Ff85BFee859AB5e",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "339832135758162744018643",
+          "priceUsd": "706159263958356215580",
+          "createdBlock": 26815161
+        },
+        {
+          "pool": "0xa7Bb1AC63BBaB0C44316E6c8C455213441689167",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "57851869210371064796539",
+          "priceUsd": "708067446000000000000",
+          "createdBlock": 34839529
+        },
+        {
+          "pool": "0xA43b424Bc609495AED4BCD88d654934b510B0aD9",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "24068317855091983928460",
+          "priceUsd": "709722933000000000000",
+          "createdBlock": 15259439
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 9,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "152774057715030729112",
+      "depthUsd": "421274647625297001058567",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x572D51A3De7c220FDD19451e4e24183B9f2eCADc",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "264082918535595980891737",
+          "priceUsd": "152774057715030729112",
+          "createdBlock": 57089306
+        },
+        {
+          "pool": "0x3f048149F291f459A38FE1d937a361B153CbA43E",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "157191729089701020166830",
+          "priceUsd": "153430926467925005261",
+          "createdBlock": 47833732
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x00000000eb7080CD447674962292248F3B6663B6",
+      "symbol": "GT",
+      "name": "GateChainToken",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "6167369000000000000",
+      "depthUsd": "364187012782477379961833",
+      "usdgDepthUsd": "192993714498429591626726",
+      "pools": [
+        {
+          "pool": "0x9d894a2214760Ef921C8B4b9dAd3A9918B89903F",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "192993714498429591626726",
+          "priceUsd": "6167369000000000000",
+          "createdBlock": 122249168
+        },
+        {
+          "pool": "0x42409bc984d20e8883E39B2983244c3037cACDF3",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "171193298284047788335107",
+          "priceUsd": "6143304129452363474",
+          "createdBlock": 122253994
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x4db7374E966097be94C6680d49156D580F097Bbf",
+      "symbol": "TIBBIR",
+      "name": "Ribbita",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "102407726670630409",
+      "depthUsd": "317782030237175921832251",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xaE71c955c00D86Eef306618f6D727B9A1A47f227",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "317782030237175921832251",
+          "priceUsd": "102407726670630409",
+          "createdBlock": 75950307
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x3F298f2b7306Bf9a9e7177Ca461C58c4c2FDfa4c",
+      "symbol": "STONKS",
+      "name": "STONKS",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "442000000000000",
+      "depthUsd": "282453632479209890125996",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x37C0Bd9540B76bE0c947a07B4be5173B799C8167",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "282453632479209890125996",
+          "priceUsd": "442000000000000",
+          "createdBlock": 5491690
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xe8ffd7e24187F72afB08d75B1bb13088A989a791",
+      "symbol": "DELTA",
+      "name": "Delta",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "2686267543363517",
+      "depthUsd": "276454198779585785531180",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xD64FbdA67E1015dF43Fa5e49F02cA844729E5F94",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "276454198779585785531180",
+          "priceUsd": "2686267543363517",
+          "createdBlock": 24555353
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x05b37Fb53A299a1b874A619e1c4C404D52C36F4C",
+      "symbol": "RDDT",
+      "name": "Reddit • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Reddit • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "95258058000000000000",
+      "depthUsd": "271119010559224018006178",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xa8744E76aED23B05F0126335E7BD38f7935D19fe",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "240507664305409983217304",
+          "priceUsd": "95258058000000000000",
+          "createdBlock": 199988
+        },
+        {
+          "pool": "0xA541143F20D7b0643123064aBF25F423E375b531",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27081229436413074831555",
+          "priceUsd": "94695197948285905558",
+          "createdBlock": 21241733
+        },
+        {
+          "pool": "0x714187EeD11d8fc9500ff6798734c8BB63a8A19b",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "3530116817400959957319",
+          "priceUsd": "95261904660386867850",
+          "createdBlock": 53270271
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc6911796042b15d7Fa4F6CDe69e245DdCd3d9c31",
+      "symbol": "VIRTUAL",
+      "name": "Virtuals Protocol",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "262016309200759816",
+      "depthUsd": "251530718091277852594426",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x9cc8c4F6118419A27f113723F1DeA646685Be55F",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "133499988805900200385043",
+          "priceUsd": "262016309200759816",
+          "createdBlock": 2300428
+        },
+        {
+          "pool": "0x7a11bC7f32AEA2f81E83DA399C70315d9662869C",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "118030729285377652209383",
+          "priceUsd": "262523503037492636",
+          "createdBlock": 1053400
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+      "symbol": "AAPL",
+      "name": "Apple • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Apple • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood AAPL / USD",
+        "proxy": "0x6B22A786bAa607d76728168703a39Ea9C99f2cD0",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "340158252360000000000",
+        "updatedAt": 1797210040
+      },
+      "priceUsd": "340158252360000000000",
+      "depthUsd": "250238804236236614524382",
+      "usdgDepthUsd": "86897454603890924094261",
+      "pools": [
+        {
+          "pool": "0x8bb3514e2204E1cDF3Ac149EFEe7Ff04D91B719f",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "125145608789469996289621",
+          "priceUsd": "339040777681004958254",
+          "createdBlock": 5645825
+        },
+        {
+          "pool": "0xAae0d815EE56e4092a5E5C2911E676Fea50B2d6D",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "86897454603890924094261",
+          "priceUsd": "340082848649823444600",
+          "createdBlock": 20889404
+        },
+        {
+          "pool": "0x783C9bbB765047CFdD2b84b92b2Ca9F11D34b7Ed",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "38195740842875694140500",
+          "priceUsd": "340145654175363963154",
+          "createdBlock": 15312374
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 2,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x61a10E8556BEd032eA176330e7F17D6a12a10000",
+      "symbol": "UUSD",
+      "name": "Unity USD",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "1000961941352111866",
+      "depthUsd": "250217025277168477079340",
+      "usdgDepthUsd": "250217025277168477079340",
+      "pools": [
+        {
+          "pool": "0xD8d602562902DDC5A253f894dB006e1F0091Ba31",
+          "quote": "USDG",
+          "fee": 100,
+          "depthUsd": "250217025277168477079340",
+          "priceUsd": "1000961941352111866",
+          "createdBlock": 65450786
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x92FD66527192E3e61d4DDd13322Aa222DE86F9B5",
+      "symbol": "SGOV",
+      "name": "iShares 0-3 Month Treasury Bond • Robinhood Toke",
+      "decimals": 18,
+      "class": "etf",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (iShares 0-3 Month Treasury Bond • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "101612345756163517523",
+      "depthUsd": "241860704158487754868241",
+      "usdgDepthUsd": "232791365499060907488904",
+      "pools": [
+        {
+          "pool": "0xfAb520051f96F4D2a32c22B6a3dD7fFfdf231bFe",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "232791365499060907488904",
+          "priceUsd": "101612345756163517523",
+          "createdBlock": 15647156
+        },
+        {
+          "pool": "0x6Ba50150B17Ffd0972915Aaf04fFd5E8f4Fa49b4",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "9069338659426847379337",
+          "priceUsd": "101774482971261891889",
+          "createdBlock": 52180289
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x9a7842EDed60b0FE1e03eEc342C82A397c821eD0",
+      "symbol": "BMNR",
+      "name": "BitMine Immersion Technologies • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (BitMine Immersion Technologies • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "11479015484274034916",
+      "depthUsd": "222265477545941333615940",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x5d79094DC442F44f2B7D08AB48e5E067B853Ed5e",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "222265477545941333615940",
+          "priceUsd": "11479015484274034916",
+          "createdBlock": 101009409
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x1b0E319c6A659F002271B69dB8A7df2F911c153E",
+      "symbol": "GME",
+      "name": "GameStop • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (GameStop • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood GME / USD",
+        "proxy": "0x27C71df6A64fB476468EdF256CF72c038baB5B67",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "20770000000000000000",
+        "updatedAt": 1797255541
+      },
+      "priceUsd": "20770000000000000000",
+      "depthUsd": "215085864527186548173300",
+      "usdgDepthUsd": "26316463647643597785185",
+      "pools": [
+        {
+          "pool": "0xE9713f453aDB9245B19559790c96F470a18F2fDF",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "188769400879542950388115",
+          "priceUsd": "20816883000000000000",
+          "createdBlock": 199929
+        },
+        {
+          "pool": "0xE2b46c905E12Ab8E2f864e4821a4325884C1B126",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "26316463647643597785185",
+          "priceUsd": "20769338000000000000",
+          "createdBlock": 17574196
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 0,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
+      "symbol": "MSFT",
+      "name": "Microsoft • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Microsoft • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood MSFT / USD",
+        "proxy": "0x45C3C877C15E6BA2EBB19eA114Ea508d14C1Af2E",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "440614087350000000000",
+        "updatedAt": 1797244052
+      },
+      "priceUsd": "440614087350000000000",
+      "depthUsd": "212677194052329019633009",
+      "usdgDepthUsd": "212677194052329019633009",
+      "pools": [
+        {
+          "pool": "0xeb60bCD1D920ad6E102690CCFC6fB488899E1510",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "212677194052329019633009",
+          "priceUsd": "440051782687361156852",
+          "createdBlock": 15302702
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 12,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x45242320DBB855EeA8Fd36804C6487E10E97FCF9",
+      "symbol": "TENDIES",
+      "name": "TENDIES",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "2394181765852433",
+      "depthUsd": "209629081313993322683695",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x237609918F330ADD285b8bC5f8f2922283D1C4C5",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "209629081313993322683695",
+          "priceUsd": "2394181765852433",
+          "createdBlock": 95557
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x0E0d2C89a5a019FE1cF762e5e33187631DACC21B",
+      "symbol": "CHUMP",
+      "name": "Chump Coin",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "1660965004761306",
+      "depthUsd": "207824620218482627695740",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x714442e9A611f8561A7dF108D6d925132937cFb8",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "207824620218482627695740",
+          "priceUsd": "1660965004761306",
+          "createdBlock": 23791956
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x56910D4409F3a0C78C64DD8D0545FF0705389870",
+      "symbol": "Index",
+      "name": "The Index",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "4264549988923149",
+      "depthUsd": "197289702306887350629762",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xD29893fFac8b29eC4Db2cfE0CDB3FE1377c028Ff",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "187149504105435633058938",
+          "priceUsd": "4264549988923149",
+          "createdBlock": 6481608
+        },
+        {
+          "pool": "0xb89DE909AE9fDF14592c868Ad532c4cA3D100222",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "10140198201451717570824",
+          "priceUsd": "4283000000000000",
+          "createdBlock": 11596537
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x411eFb0E7f985935DAec3D4C3ebaEa0d0AD7D89f",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust • Robinhood Token",
+      "decimals": 18,
+      "class": "etf",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (iShares Silver Trust • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood SLV / USD",
+        "proxy": "0x209b73908e92Ae021826eD79609845451Ecba2ce",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "38795000000000000000",
+        "updatedAt": 1797253383
+      },
+      "priceUsd": "38795000000000000000",
+      "depthUsd": "193252000643632283441657",
+      "usdgDepthUsd": "170133251449154292324314",
+      "pools": [
+        {
+          "pool": "0x8cB787e6c315D464775289BaD00FDD67d53Ecb3D",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "170133251449154292324314",
+          "priceUsd": "38861727000000000000",
+          "createdBlock": 4840957
+        },
+        {
+          "pool": "0x0Fa7BC480885DCf58Ad2ef63eC7289cF2481D51c",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "15500167991149480877902",
+          "priceUsd": "38714444000000000000",
+          "createdBlock": 14297705
+        },
+        {
+          "pool": "0xCa2734C70E3C348eDcDA36A6478c9275A0Ff0c90",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "7618581203328510239441",
+          "priceUsd": "38836395957527507316",
+          "createdBlock": 55190213
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 17,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xe934e36A439C94017B64a3FecE66AF12099aBF50",
+      "symbol": "STONKBROKER",
+      "name": "StonkBroker",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "3073795397405287",
+      "depthUsd": "188220021661374565189381",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x9cd74d5980A4BF60408B9bA2B0F6a3d368EBf594",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "171105463877346338215664",
+          "priceUsd": "3073795397405287",
+          "createdBlock": 14053369
+        },
+        {
+          "pool": "0xA9d49CAa5E906558dacDC66d563Ac78f0c26d4ef",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "17114557784028226973717",
+          "priceUsd": "3057961630967401",
+          "createdBlock": 23334934
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x7FE995a80075dF3Dc8Ae11A9b82c7FE4202CD87f",
+      "symbol": "HMM",
+      "name": "Thinking Cat",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "3658111346267897",
+      "depthUsd": "186194834886475984859748",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x2b0D0183d017c58B924401cA8AC362f6E01F0E9e",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "186194834886475984859748",
+          "priceUsd": "3658111346267897",
+          "createdBlock": 13676926
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x941AE714EC6D8130c7B75d67160Ca08f1e7d11Dd",
+      "symbol": "DELL",
+      "name": "Dell • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Dell • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "303886555329770903992",
+      "depthUsd": "174312925495790144378255",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xc30c89cB7815A1488b7998D15eEC73961707Fc5a",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "174312925495790144378255",
+          "priceUsd": "303886555329770903992",
+          "createdBlock": 199915
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x43B07D15cE533bEc5476d70C22a78a1B2B662155",
+      "symbol": "MRNA",
+      "name": "Moderna • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Moderna • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "233361083000000000000",
+      "depthUsd": "167524325703285040941339",
+      "usdgDepthUsd": "109463912223044335340915",
+      "pools": [
+        {
+          "pool": "0xB40196272A6d2EB5edF6d93bc4DC39856AD95E0E",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "109463912223044335340915",
+          "priceUsd": "233361083000000000000",
+          "createdBlock": 53787307
+        },
+        {
+          "pool": "0xA34d0667334074DF2d5BfD259e79E6B9cf1fA8Bf",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "58060413480240705600424",
+          "priceUsd": "235011111000000000000",
+          "createdBlock": 33189980
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xD7321801CAae694090694Ff55A9323139F043B88",
+      "symbol": "JUGGERNAUT",
+      "name": "The Juggernaut",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "1844586793992564",
+      "depthUsd": "152207790594420720122441",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x588b0785f50063260003B7790C42f1eF74902746",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "152207790594420720122441",
+          "priceUsd": "1844586793992564",
+          "createdBlock": 126005
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x79bbF4508B1391af3A0F4B30bb5FC4aa9ab0E07C",
+      "symbol": "Anon",
+      "name": "HeyAnon",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "177120831342302085",
+      "depthUsd": "149460657842987726610832",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x9b5a506B26A4D0710046401e98C3fdE6F7dA8029",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "149460657842987726610832",
+          "priceUsd": "177120831342302085",
+          "createdBlock": 34475222
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xdC620ec45475975D67a0639A206D1aA0d7a88888",
+      "symbol": "RDog",
+      "name": "RDog",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "1863591032278941",
+      "depthUsd": "142766543578069599353924",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x92Ec403c063eAE4e624d54d91018623445b24e98",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "142766543578069599353924",
+          "priceUsd": "1863591032278941",
+          "createdBlock": 84608077
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x5e81213613b6B86EaB4c6c50d718d34359459786",
+      "symbol": "TTWO",
+      "name": "Take-Two Interactive Software • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Take-Two Interactive Software • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "230324481000000000000",
+      "depthUsd": "139978463592517026613098",
+      "usdgDepthUsd": "135480962967599833415700",
+      "pools": [
+        {
+          "pool": "0xD9Ab4b7fAe6DC2f7020134Ec744A8F53Ef3E5E24",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "135480962967599833415700",
+          "priceUsd": "230324481000000000000",
+          "createdBlock": 48444301
+        },
+        {
+          "pool": "0xe69fE23b708362eF5817048F16E4171E0831341c",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "4497500624917193197398",
+          "priceUsd": "230064918456091886288",
+          "createdBlock": 58143876
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x156E175DD063a8cE274C50654eF40e0032b3fbcF",
+      "symbol": "AVGO",
+      "name": "Broadcom • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Broadcom • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "350607837000000000000",
+      "depthUsd": "130584066599820310280467",
+      "usdgDepthUsd": "130584066599820310280467",
+      "pools": [
+        {
+          "pool": "0x5B7C404f1d7d77F9f3885aB13d7764F8a173028c",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "130584066599820310280467",
+          "priceUsd": "350607837000000000000",
+          "createdBlock": 41495265
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+      "symbol": "AMD",
+      "name": "AMD • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (AMD • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood AMD / USD",
+        "proxy": "0x943A29E7ae51A4798823ca9eEd2ed533B2A22C72",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "418181000000000000000",
+        "updatedAt": 1797249657
+      },
+      "priceUsd": "418181000000000000000",
+      "depthUsd": "126587064418940557374902",
+      "usdgDepthUsd": "115156422440724276848068",
+      "pools": [
+        {
+          "pool": "0x48D284A2A4d3DC1b3Da08231Fe44317e7e7Aa51f",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "115156422440724276848068",
+          "priceUsd": "418396931922015805955",
+          "createdBlock": 24434284
+        },
+        {
+          "pool": "0x5ca1B5e6Cb510b3bf53E7cd8f7d9B5a71b4a4dc0",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "11430641978216280526834",
+          "priceUsd": "418242748213244916778",
+          "createdBlock": 57339019
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 5,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x822CC93fFD030293E9842c30BBD678F530701867",
+      "symbol": "BE",
+      "name": "Bloom Energy • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Bloom Energy • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "176213024833015186089",
+      "depthUsd": "126568409250154793143539",
+      "usdgDepthUsd": "116431824405938921309905",
+      "pools": [
+        {
+          "pool": "0x1baD145C8F06444E0dF81c28257cd20231Bd1f16",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "116431824405938921309905",
+          "priceUsd": "176213024833015186089",
+          "createdBlock": 53578027
+        },
+        {
+          "pool": "0xe3ECA0Fa4A9Bd2C90852c94FE4A756dA11300489",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "10136584844215871833634",
+          "priceUsd": "176202640476469904390",
+          "createdBlock": 51941611
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x8005d266423c7ea827372c9c864491e5786600ea",
+      "symbol": "LLY",
+      "name": "Eli Lilly • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Eli Lilly • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "1383128575771137991645",
+      "depthUsd": "125287951565565015268385",
+      "usdgDepthUsd": "9162550265046590475465",
+      "pools": [
+        {
+          "pool": "0xF4274130137eeE20bAD928B593d992716516CEB9",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "72957870399926972658030",
+          "priceUsd": "1383128575771137991645",
+          "createdBlock": 199960
+        },
+        {
+          "pool": "0x666bA98aB094793e276215448F2485FD8e3c3CE5",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "38871775643398109962041",
+          "priceUsd": "1367244591476493547650",
+          "createdBlock": 52639921
+        },
+        {
+          "pool": "0xF212D02146a897F5F686E9d629F6A73da534324a",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "9162550265046590475465",
+          "priceUsd": "1370486847695201822170",
+          "createdBlock": 53474367
+        },
+        {
+          "pool": "0xD2038788ebe1e0BFd7C0A6112f09778F3aeAecA6",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "4295755257193342172849",
+          "priceUsd": "1374093903917712966342",
+          "createdBlock": 51830372
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
+      "symbol": "INTC",
+      "name": "Intel • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Intel • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood INTC / USD",
+        "proxy": "0x3f390C5C24628Ac7C489515402235FeAD71D1913",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "54390000000000000000",
+        "updatedAt": 1797253491
+      },
+      "priceUsd": "54390000000000000000",
+      "depthUsd": "116087927766578897668300",
+      "usdgDepthUsd": "116087927766578897668300",
+      "pools": [
+        {
+          "pool": "0x2e5a92f5013a64661A49312111be2e8aBd33F56a",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "116087927766578897668300",
+          "priceUsd": "54371383058212198311",
+          "createdBlock": 17319236
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 3,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0x2E8c31162b855A2ffa90F6F8634643Ad6F111e18",
+      "symbol": "AI",
+      "name": "Artificial Inu",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "22977599879654301",
+      "depthUsd": "111394319553996436514851",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xc4a21f9d6485FC5893DD4A491B320a83DAF4Da1D",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "61254441916546354158243",
+          "priceUsd": "22977599879654301",
+          "createdBlock": 16574599
+        },
+        {
+          "pool": "0xD78480CAFEf722D75519e13B9f516e5704D0D659",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "50139877637450082356608",
+          "priceUsd": "23110170214106266",
+          "createdBlock": 44370059
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x70845518035A8b8816FA07D4667a8aF2a132245d",
+      "symbol": "HASH",
+      "name": "Hashprice",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "39078393005836359474",
+      "depthUsd": "101781559020274993999381",
+      "usdgDepthUsd": "101781559020274993999381",
+      "pools": [
+        {
+          "pool": "0x80b95764566747A3ab6ebb2BCf8E33B3053db9A5",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "101781559020274993999381",
+          "priceUsd": "39078393005836359474",
+          "createdBlock": 62628791
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xc72F232a6869e6CF34dC06129AfFD07F8a2a246A",
+      "symbol": "MANCER",
+      "name": "Mancer",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "332347636886661",
+      "depthUsd": "96030640587142925037147",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x543127d6a1932689fAaCc1Afad4A81146d9ccF54",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "96030640587142925037147",
+          "priceUsd": "332347636886661",
+          "createdBlock": 29785592
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x4EA005168D7F09a7A0Ba9D1DEf21a479950E44C2",
+      "symbol": "COST",
+      "name": "Costco • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Costco • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "1068077898000000000000",
+      "depthUsd": "95951900913238602808143",
+      "usdgDepthUsd": "94614913641096821766068",
+      "pools": [
+        {
+          "pool": "0x0a2121A50A09eD0796ae81F9c53fF9398355a398",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "94614913641096821766068",
+          "priceUsd": "1068077898000000000000",
+          "createdBlock": 16834694
+        },
+        {
+          "pool": "0xc478A811a0002BE4321A142D5446247456b1cB05",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "1336987272141781042075",
+          "priceUsd": "990226848325780263717",
+          "createdBlock": 48097973
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x05a3d1Cd21d0C88145E82600E62e7E496e0F222B",
+      "symbol": "AMC",
+      "name": "AMC Entertainment • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (AMC Entertainment • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "3694254000000000000",
+      "depthUsd": "92653875283532272921106",
+      "usdgDepthUsd": "82716219330426027257605",
+      "pools": [
+        {
+          "pool": "0xaA34feA710a1A737840329051D81D3B0B7C564d5",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "82716219330426027257605",
+          "priceUsd": "3694254000000000000",
+          "createdBlock": 50927257
+        },
+        {
+          "pool": "0xcF38764Ae8c92222Af4358A701871A6235Cfc7b7",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "9937655953106245663501",
+          "priceUsd": "3670409666685757115",
+          "createdBlock": 50206889
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x5f62C57e5C537887117EeF828b7E3Ad41C009FEb",
+      "symbol": "GOOD",
+      "name": "Good In The Hood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "369301128577222",
+      "depthUsd": "89476256590523228641820",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x8EA7c66395fD7e25E9713Edd0B297d4ABE05C304",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "89476256590523228641820",
+          "priceUsd": "369301128577222",
+          "createdBlock": 28982953
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xE0444EF8BF4eD74f74FD73686e2ddF4C1c5591E8",
+      "symbol": "NFLX",
+      "name": "Netflix • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Netflix • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "62202924525611634778",
+      "depthUsd": "89306458598843272104053",
+      "usdgDepthUsd": "84593475579070695431219",
+      "pools": [
+        {
+          "pool": "0x59895C0302F41aEaa129D2fa2442CEc01E7eF45E",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "84593475579070695431219",
+          "priceUsd": "62202924525611634778",
+          "createdBlock": 26251994
+        },
+        {
+          "pool": "0xeA75eA625d83aE276b9ae8B0A3dC205916EE65cF",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "4712983019772576672834",
+          "priceUsd": "62240069134947473725",
+          "createdBlock": 199947
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x1D11f0496982706C5e14A514D4E79F2e6BdE4516",
+      "symbol": "DJT",
+      "name": "Trump Media & Technology Group • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Trump Media & Technology Group • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "3201681522620807953",
+      "depthUsd": "85802278223843807603540",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x81b4Caac5d313ea0c831C4D16f8c23937602dCF1",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "65597304897715988295070",
+          "priceUsd": "3201681522620807953",
+          "createdBlock": 53853329
+        },
+        {
+          "pool": "0x31a89afd92F9397465649AD03226c52292fc1ae5",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "20204973326127819308470",
+          "priceUsd": "3230392000000000000",
+          "createdBlock": 33191528
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x97C065EEd0309F182777BfFa41A9C0027c190DF1",
+      "symbol": "SYK",
+      "name": "StrykeToken",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "16128696091347574",
+      "depthUsd": "85777717844502377674313",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x50ff1E4FF43Ef1AF6ECECCCCfc925AE673e79782",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "85777717844502377674313",
+          "priceUsd": "16128696091347574",
+          "createdBlock": 104450254
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Palantir Technologies • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood PLTR / USD",
+        "proxy": "0x820ABedFF239034956B7A9d2F0a331f9F075eB4c",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "180240000000000000000",
+        "updatedAt": 1797246432
+      },
+      "priceUsd": "180240000000000000000",
+      "depthUsd": "83796288358491369265913",
+      "usdgDepthUsd": "64738647815424054270371",
+      "pools": [
+        {
+          "pool": "0x851680416A4f4E1c463d45171d61ACDdBc8554c0",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "64738647815424054270371",
+          "priceUsd": "179965547507600785227",
+          "createdBlock": 17404520
+        },
+        {
+          "pool": "0x61be5Bfbaf17aE28Bf68006103B2e78Fe6112638",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "19057640543067314995542",
+          "priceUsd": "179614622431368018705",
+          "createdBlock": 64114888
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 15,
+      "listable": true,
+      "missing": []
+    },
+    {
+      "address": "0xF0C4BF4C582cb3836e98394b1d4e7B7281101bE8",
+      "symbol": "RBLX",
+      "name": "Roblox • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Roblox • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "74914822847601574944",
+      "depthUsd": "74876930367078511176460",
+      "usdgDepthUsd": "27452730560275919244821",
+      "pools": [
+        {
+          "pool": "0x2ef5945cd5664876b6481FdacFaA2942995a4DA8",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "38441178003010539252349",
+          "priceUsd": "74914822847601574944",
+          "createdBlock": 199994
+        },
+        {
+          "pool": "0x1BDB8e3A79Cb1a7F228808739311E23098D33d43",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "27452730560275919244821",
+          "priceUsd": "74218127408731758357",
+          "createdBlock": 51023643
+        },
+        {
+          "pool": "0x6d25417718A8D6c529130a8ccC4BfBf0a18219D3",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "8983021803792052679290",
+          "priceUsd": "74051017478929294174",
+          "createdBlock": 53511475
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xfB1bcB6817F7b8fA86896D3253b16aEB7Bd6A5A8",
+      "symbol": "worth",
+      "name": "one life, its worth an attempt",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "736525292596130",
+      "depthUsd": "74672321763535559182461",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x191AE9cDe295b1A568164a078bCD8Ce8D338FE6d",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "74672321763535559182461",
+          "priceUsd": "736525292596130",
+          "createdBlock": 6266183
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x32aC8C1D7672667D5EbdEa22935F7B06fC8D496f",
+      "symbol": "HOOD",
+      "name": "HOOD",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "67534780000000000000",
+      "depthUsd": "71959056815900694649681",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x1c1F6e283a72A68c15C816324363c794151cf913",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "71959056815900694649681",
+          "priceUsd": "67534780000000000000",
+          "createdBlock": 22913951
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xeeca2E7Dc194a320d349122d88259bB9595a4cB0",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "2113049446579110162",
+      "depthUsd": "71733169680369310845593",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xb033B4811de4E067302406a8ee98E259c99E0f6e",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "71733169680369310845593",
+          "priceUsd": "2113049446579110162",
+          "createdBlock": 102947713
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x178E54df3D091EE4D0B2534742eF9e3692b76526",
+      "symbol": "BNKR",
+      "name": "Bankr",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "162000000000000",
+      "depthUsd": "68708851150466599622581",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x04dEF3E9bBe27113A13AbB673b2f29DD4B35b8F9",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "36387623060814464824064",
+          "priceUsd": "162000000000000",
+          "createdBlock": 9080468
+        },
+        {
+          "pool": "0x559Ec27d7DD5512783126ceCae5266E6d346abC2",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "32321228089652134798517",
+          "priceUsd": "159006053591527",
+          "createdBlock": 8041668
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xedb51558887CC193BE97c3163D47306e38966435",
+      "symbol": "NMD",
+      "name": "NoMaD Wolf Clan",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "304639245328250",
+      "depthUsd": "64285816589932938560853",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xaa9844F592dFab4CDC8ad96c0FBFd0137fae00b8",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "64285816589932938560853",
+          "priceUsd": "304639245328250",
+          "createdBlock": 95130139
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x0Eed5B4F64Cbd0D28255C6a436f8987716c1D2cA",
+      "symbol": "GIGA",
+      "name": "GIGACHAD on Hood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "66170513480886",
+      "depthUsd": "64138320635392665585221",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xA192102E50a84a17968cd2636a2A2a5102cc861f",
+          "quote": "WETH",
+          "fee": 100,
+          "depthUsd": "64138320635392665585221",
+          "priceUsd": "66170513480886",
+          "createdBlock": 5115902
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC1A0D0ef8c0c353d03f006B8304A4EfB32016d3C",
+      "symbol": "PLTS",
+      "name": "Pilates",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "653429357128575",
+      "depthUsd": "64132616460083395916619",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xa3f8BC2E9FceBFA2e5A67C131DFb0FB8bcF3F964",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "64132616460083395916619",
+          "priceUsd": "653429357128575",
+          "createdBlock": 19983346
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xFc39e99e78524d7c891669F70d5aa92aB1041eb6",
+      "symbol": "SELECT",
+      "name": "Select",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "130094665520562",
+      "depthUsd": "62439616457760136274713",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x43DcC9f63a59e530Bf3707FA771334e76FB5D8E5",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "62439616457760136274713",
+          "priceUsd": "130094665520562",
+          "createdBlock": 27830592
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x9FaE5C14252275BEA63CB5bCaAc9793cd87C1E18",
+      "symbol": "CLAWDE",
+      "name": "CLAWDE",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "3068304691148232",
+      "depthUsd": "61698931795947028195918",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x49B920781c52Eebf9c614A5F2f31eaa16DB0765d",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "61698931795947028195918",
+          "priceUsd": "3068304691148232",
+          "createdBlock": 133650043
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x22D8e3B004288DA6Da60195A17031eba47d537E7",
+      "symbol": "MNST",
+      "name": "Monster • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Monster • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "42712907000000000000",
+      "depthUsd": "61306389276781128114476",
+      "usdgDepthUsd": "61306389276781128114476",
+      "pools": [
+        {
+          "pool": "0x97ff6Ee80d5855fFa18FBc2AA070C6aED265bc41",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "61306389276781128114476",
+          "priceUsd": "42712907000000000000",
+          "createdBlock": 135682679
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xcEEBF25B318201f1F949be2FabBFcEe231737139",
+      "symbol": "富贵",
+      "name": "富贵",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "397877230368822",
+      "depthUsd": "60487511324728122083903",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xec52A53D7AA278b2027C83449B425Cde8ff8015b",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "60487511324728122083903",
+          "priceUsd": "397877230368822",
+          "createdBlock": 10338241
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x31BE8f7485e36928C9De86566c62da82d4B6BF81",
+      "symbol": "VLAD",
+      "name": "The Green Bull",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "68526745474863",
+      "depthUsd": "59140951527637331923776",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x8f450B8EE34F07681B68bbb97729FCD4e8778417",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "59140951527637331923776",
+          "priceUsd": "68526745474863",
+          "createdBlock": 4050099
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xdaB0E8CE3b999D16898709A6DfC44c953bFc43b1",
+      "symbol": "GIWA",
+      "name": "GIWA",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "439740681210142",
+      "depthUsd": "57574976804797250956254",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x28f26FB95Ef30218E0090d0776A5cDF65BA44E73",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "57574976804797250956254",
+          "priceUsd": "439740681210142",
+          "createdBlock": 20576084
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x58FfE4a942d3885bAa22D7520691F611EF09e7AA",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing • Robinhood T",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Taiwan Semiconductor Manufacturing • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood TSM / USD",
+        "proxy": "0x874cF94aa8eC88Fd9560094dD065f2fB3E41Fc2F",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "332090093180000000000",
+        "updatedAt": 1797246329
+      },
+      "priceUsd": "332090093180000000000",
+      "depthUsd": "56816102429966170288208",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x07e8Ea83D4C1340774c8965125e26e12bf943bf1",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "37425040365650858722025",
+          "priceUsd": "333268765000000000000",
+          "createdBlock": 199926
+        },
+        {
+          "pool": "0x91280dB3392EA92C08d8134b5760Fb4798B69547",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "19391062064315311566183",
+          "priceUsd": "330876331390039406734",
+          "createdBlock": 37605125
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x385F4f8ae47651ce5F58F5265395a669f8281e18",
+      "symbol": "MEME",
+      "name": "A Meme Coin",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "4805432353151407",
+      "depthUsd": "55133768442425359840216",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xE2c12a7379706A291CadAaEc1d22458be2f7239D",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "30991048740241174885543",
+          "priceUsd": "4805432353151407",
+          "createdBlock": 56650176
+        },
+        {
+          "pool": "0x97BCdd384fC144899545dEB749b6DAF2AA52a2C5",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "24142719702184184954673",
+          "priceUsd": "4839410110788518",
+          "createdBlock": 53944098
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC1A0fd2b35DC2C3100305A8345a32E076148EC14",
+      "symbol": "RIALTOES",
+      "name": "Rialtoes",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "546371210344661",
+      "depthUsd": "54036059172171813315441",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x66879c2a1DBff4439bAbf34CBeA7748b5733a35c",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "54036059172171813315441",
+          "priceUsd": "546371210344661",
+          "createdBlock": 20836273
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC1A02352582cE5Dcddd40964163E2F893F07Bbd3",
+      "symbol": "VARO",
+      "name": "VARO",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "519576558087406",
+      "depthUsd": "52762689549971084343488",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xc8e88B89f39740afa5313234AAb4891c0e08199E",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "52762689549971084343488",
+          "priceUsd": "519576558087406",
+          "createdBlock": 20839317
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x6d1f3BAefB22D725b8068E60105b45C8a97Da1fA",
+      "symbol": "ALFA",
+      "name": "AlfaClub",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "195638907833025",
+      "depthUsd": "52645801911294571462554",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xDf18D5dBf9c01E875dc889Bd9FcB4663b772A1A1",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "52645801911294571462554",
+          "priceUsd": "195638907833025",
+          "createdBlock": 74705168
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1a04277dC59718639e36B5C709a8b756a664594",
+      "symbol": "CHAD",
+      "name": "GigaCHAD",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "525757962757708",
+      "depthUsd": "52238823245435375423355",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x93497547cd36e049E9D57625b34dd868744Dc990",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "52238823245435375423355",
+          "priceUsd": "525757962757708",
+          "createdBlock": 20560444
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x4A88cf518EA6B7D1184184D6eab78dF7252a74F1",
+      "symbol": "NINJACAT",
+      "name": "NinjaCat",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "665131941797153",
+      "depthUsd": "51065484425674490218528",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x0d98ed7B9D43CFd4E89918c24f5b580F6364CF4C",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "51065484425674490218528",
+          "priceUsd": "665131941797153",
+          "createdBlock": 48346520
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC1a0C3929f5e12b5CfD6Ae36f197a45beDf79417",
+      "symbol": "SESTRI",
+      "name": "Sestri",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "523446392294341",
+      "depthUsd": "50601014882826657651107",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xF397c2B570848E1684c7C824745c20d94d3B2Ca1",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "50601014882826657651107",
+          "priceUsd": "523446392294341",
+          "createdBlock": 24088000
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1a0bf772b80Ff771b3837E269813f7b62e047BE",
+      "symbol": "CIAO",
+      "name": "c1a0",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "504169255340899",
+      "depthUsd": "50595104891272171981403",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x729a922Fd514f952d9CAC76aB6225fE9844b34B5",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "50595104891272171981403",
+          "priceUsd": "504169255340899",
+          "createdBlock": 21081472
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x0762C1708F0D23F86b29D6B857121FF7DF357506",
+      "symbol": "website",
+      "name": "this is not a website",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "278286967584175",
+      "depthUsd": "47337095237785240658207",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x6D489e07d7Fe2b4Bc5749f75d56337888B68a34a",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "47337095237785240658207",
+          "priceUsd": "278286967584175",
+          "createdBlock": 26986908
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC1A06B1DC28d965C3D77A94f93cBfE5584261783",
+      "symbol": "JPORK",
+      "name": "John Pork Coin",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "470636715779094",
+      "depthUsd": "46090558654444416697751",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xe99f020BF550d00bdA074984761563a1a38a9364",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "46090558654444416697751",
+          "priceUsd": "470636715779094",
+          "createdBlock": 25205400
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1A09b3fcD7eCae009a1fb55A486EFff8823189E",
+      "symbol": "TOAD",
+      "name": "RIALTOAD",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "456088080306375",
+      "depthUsd": "45607886637402067466046",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xbc7b825052f8F66eD8C9e3830F30B814eaB170a5",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "45607886637402067466046",
+          "priceUsd": "456088080306375",
+          "createdBlock": 20839785
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1A0a5f487081af37B82058CE0f2D3554ABecC80",
+      "symbol": "RA",
+      "name": "Rivo Altus",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "455307163640468",
+      "depthUsd": "45552490508125526761261",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x57B09eAE7326f60459c48cf76D4aD82CeCCc96ef",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "45552490508125526761261",
+          "priceUsd": "455307163640468",
+          "createdBlock": 20830567
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x01637b14B7378B99dE75A64d50656d98488D9a4d",
+      "symbol": "MARIAN",
+      "name": "Lady Marian",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "147573903490402",
+      "depthUsd": "45425469749981864011800",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xFE331fD29b54bCE09D52988FA691e3B18B0A4081",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "45425469749981864011800",
+          "priceUsd": "147573903490402",
+          "createdBlock": 58540
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x98096d17e191B3dA1d5f99a6D7b3584351b11E18",
+      "symbol": "BONER",
+      "name": "Boner Coin",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "4146098176034286",
+      "depthUsd": "45263358073773032070194",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xBd5cd6515ca6285941FbC177381dC8ED4844e6b8",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "45263358073773032070194",
+          "priceUsd": "4146098176034286",
+          "createdBlock": 50448989
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xedAee44320107CAa714BaAEc486261A87F27022d",
+      "symbol": "PONGO",
+      "name": "PONGO",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "269754510400271",
+      "depthUsd": "44480933671542108649485",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xdEc8F541FF159D2B4ABD3c3b041CD739BD7C486F",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "44480933671542108649485",
+          "priceUsd": "269754510400271",
+          "createdBlock": 9759595
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x7C886Aedba7874F154c4Ad5F8bfFbCD5E8584551",
+      "symbol": "VCNT",
+      "name": "ViciCoin",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "17961622513995735500",
+      "depthUsd": "44042782203871163450359",
+      "usdgDepthUsd": "33530278718110120353271",
+      "pools": [
+        {
+          "pool": "0x836E4F6D92194F210F79192B2FaaF682502D56E8",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "33530278718110120353271",
+          "priceUsd": "17961622513995735500",
+          "createdBlock": 81018774
+        },
+        {
+          "pool": "0x934b918669A1dD46947EbD4c28f17FAC2d703C8c",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "10512503485761043097088",
+          "priceUsd": "17966398029516498714",
+          "createdBlock": 81020713
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x408c14038a04f7bD235329E26d2bf569ee20e250",
+      "symbol": "NU",
+      "name": "Nu • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Nu • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "12719276000000000000",
+      "depthUsd": "43113100862251616254937",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xb6d047637151f6De1d02028acdd187Aa9cb7AFE3",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "43113100862251616254937",
+          "priceUsd": "12719276000000000000",
+          "createdBlock": 199955
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x62C71cd34a52c30d894419CBcc55Db2aFA8032eA",
+      "symbol": "YOLO",
+      "name": "YOLO",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "246101294734359",
+      "depthUsd": "42759560918618139491464",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x52FcB1D83191E06ef2d2D9f460609CA22a923558",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "42759560918618139491464",
+          "priceUsd": "246101294734359",
+          "createdBlock": 10204613
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x25aFCF60ceD8Eb1Bf0A49fA7A2CD6770371e97ca",
+      "symbol": "Pikku",
+      "name": "Pikku",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "96806792190242",
+      "depthUsd": "40754152353359225048774",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x5d19dd930dA773c50BF3ebE582fFb97B94695c49",
+          "quote": "WETH",
+          "fee": 500,
+          "depthUsd": "40754152353359225048774",
+          "priceUsd": "96806792190242",
+          "createdBlock": 137771632
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xd938E7a9DFC827151815F0caA2Da82dca01De137",
+      "symbol": "KO",
+      "name": "Coca-Cola • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Coca-Cola • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "94293698620737635527",
+      "depthUsd": "40629079657003409663406",
+      "usdgDepthUsd": "40629079657003409663406",
+      "pools": [
+        {
+          "pool": "0xe5625cDB5E195C429c82ECC657E524DaA7737b67",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "40629079657003409663406",
+          "priceUsd": "94293698620737635527",
+          "createdBlock": 135686802
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x232CDFc415D10b673845D83Dc02ba2eaBe7e30d1",
+      "symbol": "IF",
+      "name": "What If",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "165476111613450",
+      "depthUsd": "40105762509180706972850",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x39A200271525E9641e799127bdAB299DAeF21953",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "40105762509180706972850",
+          "priceUsd": "165476111613450",
+          "createdBlock": 6657668
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x7b630F080807DF83908b4aDE46BA6396EE66b098",
+      "symbol": "BLINK",
+      "name": "dont blink",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "115721346672190",
+      "depthUsd": "39729980663171011299137",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x6E31E066Aa531BCb11133B4E7fe95A1A1eD50daA",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "37660289671212566702165",
+          "priceUsd": "115721346672190",
+          "createdBlock": 31531528
+        },
+        {
+          "pool": "0x8B02be36a357B9Fa299F5fF40338443fd01c8833",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "2069690991958444596972",
+          "priceUsd": "114863218774454",
+          "createdBlock": 56448477
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xAa07A0e9209e16aC99708C3EC70159c6eF3128A3",
+      "symbol": "ORBIO",
+      "name": "Orbio.so",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "12713251897417074",
+      "depthUsd": "39129142045523844332143",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x75Ee717303F5212CC1bE3C52ea21f7128954902e",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "39129142045523844332143",
+          "priceUsd": "12713251897417074",
+          "createdBlock": 56715443
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x77581054581B9c525E7dd7a0155DE43867532d03",
+      "symbol": "WISHBONE",
+      "name": "WISHBONE",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "171030770396037",
+      "depthUsd": "38936224480613152909652",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x6Ec89bFF5E684C2561d0a88e185D8D4eb4b3AA30",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "38936224480613152909652",
+          "priceUsd": "171030770396037",
+          "createdBlock": 4518131
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x9433D16f5F0FD7F031310dE92BbCCBfdC1afa1fa",
+      "symbol": "VM",
+      "name": "VM",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "93224927982537",
+      "depthUsd": "38812652356024272582184",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xb17894D26ef758dCF5A563C1f34AdBd02993Ff93",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "38812652356024272582184",
+          "priceUsd": "93224927982537",
+          "createdBlock": 93535503
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1A0805Ec513E51a93375064Aa2E6B3A97EB241F",
+      "symbol": "00",
+      "name": "r00t.io",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "386790948477212",
+      "depthUsd": "38631927975741931472453",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x42b25998849d392740DaD59B281363c60304e300",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "38631927975741931472453",
+          "priceUsd": "386790948477212",
+          "createdBlock": 34758326
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xc1a0f3cD6564330cD3E275c5328eA8307efC6703",
+      "symbol": "WHATS",
+      "name": "?",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "385215170590586",
+      "depthUsd": "38455944870821133398790",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xb5a6D86732b5227001065f1c3FA9247367adC7Fb",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "38455944870821133398790",
+          "priceUsd": "385215170590586",
+          "createdBlock": 26948117
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xe7dec18b0b29C8e02FB90a5dCe413b3BC66e8251",
+      "symbol": "STASH",
+      "name": "Stash",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "12859305876509190",
+      "depthUsd": "37695159709071417640746",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xD1c3AFDFec3b9933fb1826B667A12923911F4463",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "35245792524454783114731",
+          "priceUsd": "12859305876509190",
+          "createdBlock": 53656855
+        },
+        {
+          "pool": "0xe5912cC8BaF34594b0A1FF6Ac4F325d74eCE9833",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "2449367184616634526015",
+          "priceUsd": "13113252105495696",
+          "createdBlock": 67501909
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x07EBB29a38Fbcb41563817e5E19f2ceC619C90D2",
+      "symbol": "BUN",
+      "name": "Bundle Cat",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "10515773590848941",
+      "depthUsd": "37494868501549667092324",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x4F22b1A543711903604d5E84333A9FdD4A63166d",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "37494868501549667092324",
+          "priceUsd": "10515773590848941",
+          "createdBlock": 52921407
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x8d4dFaaA4198b6486E0293Fec914C2B6a821D4DC",
+      "symbol": "KITSU",
+      "name": "KITSU",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "173688866345610",
+      "depthUsd": "35426275070812911589894",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xfF4BA5ff0a3Fc2EFf177F1C6eE09825bf2111434",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "35426275070812911589894",
+          "priceUsd": "173688866345610",
+          "createdBlock": 62881
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xd917B029C761D264c6A312BBbcDA868658eF86a6",
+      "symbol": "USAR",
+      "name": "USA Rare Earth • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (USA Rare Earth • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "6445454923316846380",
+      "depthUsd": "35305706716753104830262",
+      "usdgDepthUsd": "35305706716753104830262",
+      "pools": [
+        {
+          "pool": "0x04391780F519B7d3ba59c9590459D76e23d225C4",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "35305706716753104830262",
+          "priceUsd": "6445454923316846380",
+          "createdBlock": 19959516
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xA80eb66b3E0CF66ccB46f8b8C9e7ff5803eEb820",
+      "symbol": "WEN",
+      "name": "Wen Lambo",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "16053940785007",
+      "depthUsd": "34783432639818113550082",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x3F98045d6bc0fEF56bf69E85F1efA7F5100e7c48",
+          "quote": "WETH",
+          "fee": 3000,
+          "depthUsd": "34783432639818113550082",
+          "priceUsd": "16053940785007",
+          "createdBlock": 4776945
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x80E10255A83B257F5A8674D363F547842aa53b8e",
+      "symbol": "TTEQ",
+      "name": "T. Rowe Price Exchange-Traded Funds, Inc. T. Row",
+      "decimals": 18,
+      "class": "etf",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (T. Rowe Price Exchange-Traded Funds, Inc. T. Rowe Price Technology ETF • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "34291983847413760777",
+      "depthUsd": "33196045294116732148969",
+      "usdgDepthUsd": "33196045294116732148969",
+      "pools": [
+        {
+          "pool": "0x59848647Aff854D7ea97A9FF955653dA178E8677",
+          "quote": "USDG",
+          "fee": 500,
+          "depthUsd": "33196045294116732148969",
+          "priceUsd": "34291983847413760777",
+          "createdBlock": 121306085
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x521934eA44568164cd3A578E5823DBa0dE700880",
+      "symbol": "ANSEM",
+      "name": "The Black Bull",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "138351090812721",
+      "depthUsd": "33045629031030279950740",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xd6f736daeD530Bb973cA32E7149Be17E22BaB3ff",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "33045629031030279950740",
+          "priceUsd": "138351090812721",
+          "createdBlock": 4135814
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x451b42A15100C340CA12F7c66DE06fac5EA2D751",
+      "symbol": "BOW",
+      "name": "Longbow",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "2522951907236646",
+      "depthUsd": "33042060550568905874946",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xDaF8038E8Eab4A56bD1C0485D414241622384FEF",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "33042060550568905874946",
+          "priceUsd": "2522951907236646",
+          "createdBlock": 45425117
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x57C0E45cB534413D1C20A4240955d6bB250BB4F1",
+      "symbol": "UP",
+      "name": "up",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "105672457488231564",
+      "depthUsd": "32366113980571274065639",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x4EF94cD1Ab45eBbB50F9E73Cd6e45C5027caa3F7",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27868686937692734408525",
+          "priceUsd": "105672457488231564",
+          "createdBlock": 6559878
+        },
+        {
+          "pool": "0xb51d3B81eb40f233919AF58bF8BCA4A57E07192b",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "4497427042878539657114",
+          "priceUsd": "106435000000000000",
+          "createdBlock": 33152542
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x5E453647539D4DD766D7C4c3D6CE589900D39415",
+      "symbol": "BRACKETS",
+      "name": "Sports Brackets",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "178026071561924",
+      "depthUsd": "32363269556458641483046",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x5c5c7264AeE5bE47FC2ec4Ac2b5Db475e8ae5342",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "32363269556458641483046",
+          "priceUsd": "178026071561924",
+          "createdBlock": 27401992
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xfeb1AB438e274B2a2Ef0657BE64AA7DB073441a3",
+      "symbol": "STONKD",
+      "name": "StonkDrop",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "92613761556910",
+      "depthUsd": "32079623004520597724278",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x4a5996E00065ACd791A44c2115Bb6808b3bC2BA0",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "32079623004520597724278",
+          "priceUsd": "92613761556910",
+          "createdBlock": 82621979
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xe15db7C8547A0adD11eB26A700246cCa08aEfCe5",
+      "symbol": "WOOF",
+      "name": "Shibinhood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "178349216996",
+      "depthUsd": "32052406105254661085534",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x2a004148BE6eFeE250420d93a1AC6393E32D2D60",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "32052406105254661085534",
+          "priceUsd": "178349216996",
+          "createdBlock": 21107086
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x980dcf6766FA79f5Cf0c4AAdb3ab477ff15a9619",
+      "symbol": "IBM",
+      "name": "IBM • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (IBM • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "277509180276783141725",
+      "depthUsd": "31578256325752530061040",
+      "usdgDepthUsd": "17817959277508068999546",
+      "pools": [
+        {
+          "pool": "0x8cD848ce18b829C5c769AFf27164078bB52e0E97",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "17817959277508068999546",
+          "priceUsd": "277509180276783141725",
+          "createdBlock": 55630017
+        },
+        {
+          "pool": "0xA0A79bC62fC822f3bcDF0EBbc586031781c53a5B",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "13760297048244461061494",
+          "priceUsd": "276985961191727415822",
+          "createdBlock": 33189968
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xc270D8C4974c85E28e56B7f3D8c8ca96A8719d74",
+      "symbol": "BIT",
+      "name": "1 Bit",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "69450708021804",
+      "depthUsd": "30428875905462288791369",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xDdf03AC9A094B700be2475872deFc34cA4837e0a",
+          "quote": "WETH",
+          "fee": 100,
+          "depthUsd": "30428875905462288791369",
+          "priceUsd": "69450708021804",
+          "createdBlock": 137872455
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x59818904ab4cE163b3cE4FfB64f2D6Ca02c434B4",
+      "symbol": "QUBT",
+      "name": "Quantum Computing • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Quantum Computing • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "5463499000000000000",
+      "depthUsd": "30115540537750956435115",
+      "usdgDepthUsd": "23672597255724752303450",
+      "pools": [
+        {
+          "pool": "0x227Bbce9A81B3694b01754298a983Be3F9E44A93",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "23672597255724752303450",
+          "priceUsd": "5463499000000000000",
+          "createdBlock": 50888825
+        },
+        {
+          "pool": "0x2E2a857C08aD6C09f1d1EC4FDB4Cc7cd06cF17f4",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "6442943282026204131665",
+          "priceUsd": "5502277000000000000",
+          "createdBlock": 199917
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xBaabCB1800C539a58a46035d3982403a37FD6d5D",
+      "symbol": "MRDN",
+      "name": "Meridian",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "2731101869907825",
+      "depthUsd": "29850130320584393279139",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x6626eF9f5Ca630b19cBaE5A75139c969F9D9643A",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "29850130320584393279139",
+          "priceUsd": "2731101869907825",
+          "createdBlock": 24284421
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x4b3A3FF4Ec9D289727e24A8152F406Bada44264D",
+      "symbol": "FIH",
+      "name": "Frog In Hood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "108074933537861",
+      "depthUsd": "29651651201022225723110",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x6c402550eB35Ef0cE7E442654E5431C6d15A1d13",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "29651651201022225723110",
+          "priceUsd": "108074933537861",
+          "createdBlock": 870291
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x84CAb63bc87912E71ad199ff14A0bA45de68FeF8",
+      "symbol": "SKHY",
+      "name": "SK hynix Inc. American Depositary Shares • Robin",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (SK hynix Inc. American Depositary Shares • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "127638518817357058629",
+      "depthUsd": "29378784720669062223591",
+      "usdgDepthUsd": "29378784720669062223591",
+      "pools": [
+        {
+          "pool": "0x5F2a5025feb93a4C44DA4E3B37e4fD3Fb0ab5171",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "29378784720669062223591",
+          "priceUsd": "127638518817357058629",
+          "createdBlock": 54295139
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x416D0C4B431Cfa33b4A4974e3DfC9f5089137148",
+      "symbol": "ARROWFARM",
+      "name": "ARROWFARM",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "4825453000000000000",
+      "depthUsd": "29221544300148654661843",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x81Af43B4A865633Cd16c9758569CDB5846C54CAF",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "29221544300148654661843",
+          "priceUsd": "4825453000000000000",
+          "createdBlock": 73420752
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x2fdaa4604F10F4AE7f66fa48A174bCd25b1ece20",
+      "symbol": "MCD",
+      "name": "McDonald's • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (McDonald's • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "285357657000000000000",
+      "depthUsd": "29210128091960298176361",
+      "usdgDepthUsd": "29210128091960298176361",
+      "pools": [
+        {
+          "pool": "0x2e97F9Ec9C6BAC972aB5BC1b8a1A7973B701dd97",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "29210128091960298176361",
+          "priceUsd": "285357657000000000000",
+          "createdBlock": 100372061
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xE77d354898A44808ff3999947002785CD727BEd5",
+      "symbol": "SFI",
+      "name": "Spice",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "49116012096381719394",
+      "depthUsd": "29023432003415540088793",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x013E9F1303e76dB3A318cc3012b5de64eccbE50d",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "29023432003415540088793",
+          "priceUsd": "49116012096381719394",
+          "createdBlock": 6258886
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x2cC0FAC44B8252f6B10208B091aFf2c94B4da77D",
+      "symbol": "INJOH",
+      "name": "Sinjoh",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "97117989017007",
+      "depthUsd": "28831868746182944871499",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xB09fa4f04032b9d9e690ac4a1d29523b5f9A72DC",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "28831868746182944871499",
+          "priceUsd": "97117989017007",
+          "createdBlock": 23753682
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x18E674231A58c239Dc7DaeDcffE15Ec3A24cff5c",
+      "symbol": "HOOKR",
+      "name": "Hookr.fun",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "4454977742140292",
+      "depthUsd": "28704095963325402199237",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x42b19e5e3F28C4148C518444546f102F6ba87aB1",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "28704095963325402199237",
+          "priceUsd": "4454977742140292",
+          "createdBlock": 44670629
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x7331991062f3B1E4eb0FD0506bF1ff0779e08b91",
+      "symbol": "DOHO",
+      "name": "Dopehood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "20932138306016",
+      "depthUsd": "28670567242969237410365",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x7F40Ee34a3c4cD5eA77788F437651f5B0861c31A",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "28670567242969237410365",
+          "priceUsd": "20932138306016",
+          "createdBlock": 9815227
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x63E25Df842584AE318b4FD8eFE46f89355AA317B",
+      "symbol": "BUGZ",
+      "name": "Bugz",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "24350715890579",
+      "depthUsd": "28361993633830724644191",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x4C5b7B0e90482feA17f3eb78968f65cEe7c69a52",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "28361993633830724644191",
+          "priceUsd": "24350715890579",
+          "createdBlock": 129309059
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x9e148C5716b5aAdCFD3B71cEAE9EE7a9e22C29E2",
+      "symbol": "xAERO",
+      "name": "Aero",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "334290851508768160",
+      "depthUsd": "27973065734273680561727",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x7dED936E95a92e3DEd41dAe97d313F0D1a6F386c",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27973065734273680561727",
+          "priceUsd": "334290851508768160",
+          "createdBlock": 123347765
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x17bb0C898254406b1Ea2e8E99B0C263e26c9E4a4",
+      "symbol": "DIH",
+      "name": "Dog In Hood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "38651219199113",
+      "depthUsd": "27643764081761588782893",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x21c37681013d088789C6AeD0C0a665cc7b7C1BfB",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27643764081761588782893",
+          "priceUsd": "38651219199113",
+          "createdBlock": 794154
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xfDBb27E971E72E38C41b1C772FB409C94dd92789",
+      "symbol": "VLAD",
+      "name": "The Robinhood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "110110265021374",
+      "depthUsd": "27548076721738628307332",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x8a3aE9184141C085BAD6aBfEFcC626dE288be3d3",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27548076721738628307332",
+          "priceUsd": "110110265021374",
+          "createdBlock": 4391948
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x38bb87Cf3E7344A82be7CD671c191f015b97eEe6",
+      "symbol": "SANTACOIN",
+      "name": "SANTAHOOD",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "107200328893813",
+      "depthUsd": "27451619698157243931974",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x3f281AD0B210F92eA5c1565fB6fB14C0936803eA",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "27451619698157243931974",
+          "priceUsd": "107200328893813",
+          "createdBlock": 1513272
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x677406e6d47a78Dd9416Cad79D93f8551282e5f6",
+      "symbol": "CMG",
+      "name": "Chipotle • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Chipotle • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "39730718604643575359",
+      "depthUsd": "26932733870997034291178",
+      "usdgDepthUsd": "26932733870997034291178",
+      "pools": [
+        {
+          "pool": "0x288AF4b5AD88944F88C07d43bb66644337F986a8",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "26932733870997034291178",
+          "priceUsd": "39730718604643575359",
+          "createdBlock": 135688363
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xf8B0Df029F2a48551768842659bE73D847d925ff",
+      "symbol": "INVEST",
+      "name": "Invest",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "226669308868082",
+      "depthUsd": "26649091051777420972192",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x8c92df9e9e5DE3C78C2021b6F637DCAa3E9bEf89",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "26649091051777420972192",
+          "priceUsd": "226669308868082",
+          "createdBlock": 46802512
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x25C288E6D899b9BC30160965aD9644c67e73bE0C",
+      "symbol": "F",
+      "name": "Ford Motor • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Ford Motor • Robinhood Token), checked 2026-12-14",
+      "feed": null,
+      "priceUsd": "11863624000000000000",
+      "depthUsd": "26314677155207470754468",
+      "usdgDepthUsd": "26314677155207470754468",
+      "pools": [
+        {
+          "pool": "0x4dbAC19E895322ac5b93abad9008691632bFFC05",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "26314677155207470754468",
+          "priceUsd": "11863624000000000000",
+          "createdBlock": 55294479
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0xAE2Df3c1749daEE721c1BFcbbFDde5D61ae7cb99",
+      "symbol": "BTCETHUSDTBNBUSDCXRPSOLT",
+      "name": "Bitcoin Ethereum Tether USDt BNB USDC XRP Solana",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "31654236854831",
+      "depthUsd": "26205064392538718953488",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x708aEf3736C15FCc1c0b3606C5b9a33fe8656784",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "26205064392538718953488",
+          "priceUsd": "31654236854831",
+          "createdBlock": 13475927
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x24d8657e10AF588b12de3E102a116f77b9E35ee8",
+      "symbol": "GWOOD",
+      "name": "Greenwood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "141589356563622",
+      "depthUsd": "26035989563260388510501",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x72678B2e8dDedad5865272A857733d8dC98Eb771",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "26035989563260388510501",
+          "priceUsd": "141589356563622",
+          "createdBlock": 15106853
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xC76B6020a3D7f4bb5cEE85d44F8b0Da6a6Ee7616",
+      "symbol": "TMF",
+      "name": "The Mutual Fun",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "134518512765820",
+      "depthUsd": "26003569368402646293087",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xE71058168390371d86a9d98d73acAd4758a8c06E",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "26003569368402646293087",
+          "priceUsd": "134518512765820",
+          "createdBlock": 98699721
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xB90A19fF0Af67f7779afF50A882A9CfF42446400",
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": false,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Sandisk Corporation • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood SNDK / USD",
+        "proxy": "0xfb133Fa4B7b385802B693a293606682Df47109A3",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "690134800000000000000",
+        "updatedAt": 1797255086
+      },
+      "priceUsd": "690134800000000000000",
+      "depthUsd": "25984335944962398161363",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xA1e1C9519cD5ae47e9A935645E1A7b935b944559",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "25984335944962398161363",
+          "priceUsd": "686835441080499447267",
+          "createdBlock": 24436836
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xd5BF43f29BF7Aa5bb42Ae9e217b84B86EB7a4B94",
+      "symbol": "LOCK",
+      "name": "HoodLock",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "84713696893244",
+      "depthUsd": "25407914259600883020076",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x4562cA679DcCc38f2dd59d28B2eBFEC99f507AF2",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "25407914259600883020076",
+          "priceUsd": "84713696893244",
+          "createdBlock": 25280576
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x2103faA9D1762e27a716C61718b3aCf3Ec1F9bf1",
+      "symbol": "FOX",
+      "name": "Robin Hood",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "87834517424607",
+      "depthUsd": "25381250551038218305145",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x9C49F21aDDa14AF527BC56C2a8fAb854F6248685",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "25381250551038218305145",
+          "priceUsd": "87834517424607",
+          "createdBlock": 6439983
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x152f7613f362Abf1C05DB2EF2D6ef220302bf840",
+      "symbol": "MAG7",
+      "name": "Magnificent 7",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "1866029000000000000",
+      "depthUsd": "24292716009492670215117",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x064014dfC631ac9E60fC3e0b6F6cFc4fDb7C8382",
+          "quote": "USDG",
+          "fee": 10000,
+          "depthUsd": "24292716009492670215117",
+          "priceUsd": "1866029000000000000",
+          "createdBlock": 90702420
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0x2142d4816E259fd7C119f61c772e39AE0CdAAFde",
+      "symbol": "BROW",
+      "name": "eyebrow",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "86989975242385",
+      "depthUsd": "24251866433422933033226",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0xC54abD6D98EAc675b9715C740a50A1be6457297b",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "24251866433422933033226",
+          "priceUsd": "86989975242385",
+          "createdBlock": 15774776
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xAd05253A381FeAde280Ca50bf875dc8113E8a746",
+      "symbol": "PROPS",
+      "name": "Propbase",
+      "decimals": 8,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "3716941555987911",
+      "depthUsd": "24247110070261880692710",
+      "usdgDepthUsd": "24247110070261880692710",
+      "pools": [
+        {
+          "pool": "0x59eBF885C979139a4Ea87601d98A5e20B3439Bca",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "24247110070261880692710",
+          "priceUsd": "3716941555987911",
+          "createdBlock": 100947350
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": true,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed"
+      ]
+    },
+    {
+      "address": "0x3B9B713a3bBA6c3388371CFDB072CD70118Bb727",
+      "symbol": "RH67",
+      "name": "Robinhood's Fastest Asset",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "70782121502578",
+      "depthUsd": "24188304397441296929912",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x0a5d1657027e555d47c3dD669E4B04AB22485616",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "24188304397441296929912",
+          "priceUsd": "70782121502578",
+          "createdBlock": 15009715
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xFdae23CE76018Da62507bB5ef20e6ef5450e8312",
+      "symbol": "VAULT",
+      "name": "PonsVault",
+      "decimals": 18,
+      "class": "meme",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "73780896075935",
+      "depthUsd": "23703613096532413252570",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x52f32C64638804B9162FAfe28f4F883A2812CFe9",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "23703613096532413252570",
+          "priceUsd": "73780896075935",
+          "createdBlock": 21027287
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xe6864e4630D4d7A0cAd2E61f6BC2C0dcAD777712",
+      "symbol": "LINK",
+      "name": "Link",
+      "decimals": 18,
+      "class": "crypto",
+      "listed": false,
+      "officialSource": null,
+      "feed": null,
+      "priceUsd": "60464869022679",
+      "depthUsd": "20067136605563944190380",
+      "usdgDepthUsd": "0",
+      "pools": [
+        {
+          "pool": "0x835e4B15d72029866108393F1BbCb34D7Bc04399",
+          "quote": "WETH",
+          "fee": 10000,
+          "depthUsd": "20067136605563944190380",
+          "priceUsd": "60464869022679",
+          "createdBlock": 9236014
+        }
+      ],
+      "checks": {
+        "officialSource": false,
+        "feed": false,
+        "feedTier": false,
+        "usdgPool": false,
+        "priceGap": null
+      },
+      "gapBps": null,
+      "listable": false,
+      "missing": [
+        "official address",
+        "Chainlink feed",
+        "USDG pool of 10,000 USD below the 1% fee tier"
+      ]
+    },
+    {
+      "address": "0xad25Ac6C84D497db898fa1E8387bf6Af3532a1c4",
+      "symbol": "BABA",
+      "name": "Alibaba • Robinhood Token",
+      "decimals": 18,
+      "class": "stock",
+      "listed": true,
+      "officialSource": "https://api.robinhood.com/rhj/assets (Alibaba • Robinhood Token), checked 2026-12-14",
+      "feed": {
+        "name": "Robinhood BABA / USD",
+        "proxy": "0x62Cc8F9b5f56a33c9C8A60c8B92779f523c4E984",
+        "tier": "custom",
+        "heartbeat": 86400,
+        "deviationPct": 0.5,
+        "decimals": 8,
+        "assetClass": "Equity",
+        "answerUsd": "86978850000000000000",
+        "updatedAt": 1797243508
+      },
+      "priceUsd": "86978850000000000000",
+      "depthUsd": "16723606739313284091828",
+      "usdgDepthUsd": "16723606739313284091828",
+      "pools": [
+        {
+          "pool": "0xa57ab582b310dd6f9e934EA1EEEa152741545E6A",
+          "quote": "USDG",
+          "fee": 3000,
+          "depthUsd": "16723606739313284091828",
+          "priceUsd": "87033248795812672475",
+          "createdBlock": 53204185
+        }
+      ],
+      "checks": {
+        "officialSource": true,
+        "feed": true,
+        "feedTier": true,
+        "usdgPool": true,
+        "priceGap": true
+      },
+      "gapBps": 6,
+      "listable": true,
+      "missing": []
+    }
+  ]
+}

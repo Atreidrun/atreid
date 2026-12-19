@@ -1,0 +1,143 @@
+{
+  "chainId": 46630,
+  "deployedAt": "2026-12-08",
+  "deployBlock": 162465255,
+  "deployer": "0x722452AC089d982C0ed4F649380b90a0c61Ab31C",
+  "contracts": {
+    "AnchorVault": "0x5b0ce0Eb2E83bb7ff28d040eE30Fc96E27923B56",
+    "BatchSettler": "0xD310d533Eee6ecA20F7B1F7ebD320c53FF3f8208",
+    "CreditRegistry": "0xAE4e8d09E61b711b812d94aF77e541128b3E6994",
+    "InsuranceFund": "0x230AcE04923545524777FB20955e4D79509D2e94",
+    "LanternRegistry": "0x18ceD61Bf4eE7720F971c2a98FFC8DC3b74A3131",
+    "LeaseRegistry": "0x882CCAC07e3B8E87d0312B6Eb30Ce0E3e5ff0DEc",
+    "MarketCalendar": "0x4CAb2068E110D7A458A76483D3620c9a22A1B425",
+    "NoteTree": "0xe3335aF20CA9e468cA207EE49Bf0D7Ece7Df9Aa6",
+    "OracleRouter": "0x72E678Eaa6a0D89B046e413407f66f86cE78E635",
+    "Poseidon2Hasher": "0x3ca9AdF137f5cc46672526e3aBAF3309eDa63103",
+    "PriceEpochs": "0x5742d929c62Fc42f1e4F07a865Bc1BC9DCf2A216",
+    "RiskEngine": "0xec11a7338FE25a42040FbCCadd0758Cce2CA3d2d",
+    "ShieldedPool": "0xc135f23Ba01625D79e8b5B88D84bbdD85a4b7Cf2",
+    "AtreidConfig": "0x03838B432461D5fE92F7E79f58D505e2cfF98f51",
+    "UniswapV3Adapter": "0x551a964b57b379FfaE362Cf8d73eEc6EeB21898E"
+  },
+  "verifiers": {
+    "borrow": "0xfd94FF539653DbDaD56471A0005f22560d46Dccf",
+    "claim": "0x06E699AF2C03176A9C3F333e5B7e800967C61c61",
+    "fund": "0x9D0D93Ee559278f613c8f68Dd50a6a2686F0142A",
+    "health": "0x6F717FC4FbEdF776e63FC0061E60E6875E000aCf",
+    "lease_open": "0x3987Aa5Bd5b8c05992a534A3F42bfA5CEE6b70Ab",
+    "lender_withdraw": "0x30f2FE5525374804aa97Ba749d2d7c87c3988b32",
+    "operator": "0x231E06B24F0982876BeF83947a2fa4844067d3d0",
+    "reel": "0x9Fe75Eed2BC8d1309995b4B0D67Fd8169232a876",
+    "repay": "0x093E4999Bf1152792D0724DD31949C38a181eFC5",
+    "retire": "0x4F8dcB18756a9517bBdD19B999E2E72E97FB1f37",
+    "tier": "0x6695F0df4a5BD6169c25781b4f0718d0b92fE948",
+    "trade": "0x9E9696593c02D72235BcCC6DADAdCDB8E110dB38",
+    "withdraw": "0x1aA66C81A790cc99f6d91345a20BF75b82437813"
+  },
+  "roles": {
+    "timelock": "0x6825546518B979e049a18F72ab0e664fDEFe23DE",
+    "minDelay": 300,
+    "admin": "0xB9Ae4377b5DF37CE20f19eC5ef9c3Bf0C8DC0e30",
+    "guardian": "0xcE6aF4bA74cee8713EC34cB9840a419f256826E0",
+    "keeper": "0xA2bCd4d05eD9f372af35b8345344f776079A971A"
+  },
+  "lantern": {
+    "combinedPubX": "21084901806852431344418092146864931690181513136021448062746378558298528931292",
+    "combinedPubY": "741890792174928512881594810932470102917438403009196440729547371455981354199",
+    "members": [
+      "0xcA0880a10C814AB2861068C829BEbE1fF90FBC76",
+      "0x91F6D8F4286d9ED5481DED60f4Fdcb6FaB541D22",
+      "0xe8ECAaD9A0450c238AfC1D632a9647CD6EbDcd4C",
+      "0xa93DfD031Cc1efB1eD9736b65389dD3CB6ce9D8E",
+      "0xD92f8e76166D985287936b9c7B5A14215FC631A9"
+    ],
+    "dealerDestroyedEvidence": "0x4d4778e68cd4a6a606ef80082f9a675626ec26ff126c698e7ba12427fb119010"
+  },
+  "thirdParty": {
+    "USDG": {
+      "address": "0x7E955252E15c84f5768B83c41a71F9eba181802F",
+      "source": "https://docs.paxos.com/guides/stablecoin/usdg/testnet",
+      "checked": "2026-11-27",
+      "onchain": "Global Dollar, USDG, 6 decimals"
+    }
+  },
+  "mocks": {
+    "note": "Testnet only (docs/13 section 3): no official Stock Tokens, Chainlink feeds or Uniswap on Robinhood Chain testnet.",
+    "router": "0x328894E92A7970cc6b9b49B314f1d4deD7EfA80a",
+    "assets": [
+      {
+        "ticker": "MOCK_NVDA",
+        "token": "0xfb3bd4d292b2C83aa74154b66980259E74E76F97",
+        "feed": "0x84d6001872d405006BB55fe357265fa8120da0f1"
+      },
+      {
+        "ticker": "MOCK_TSLA",
+        "token": "0xBef29F9Ec18769686fB7a306fB96f3e1F09af0CF",
+        "feed": "0x348f6B6DdB95f50b3390165256C94DbDA7A1158B"
+      },
+      {
+        "ticker": "MOCK_AAPL",
+        "token": "0x93237fAfF3e7dB030FaEe2A784dF8FDa4cEf6C96",
+        "feed": "0x2727853CEaf82B0FD49FdbcEb6B57FA56554d6f6"
+      }
+    ]
+  },
+  "circuits": {
+    "noir": "1.0.0",
+    "bb": "5.3.0",
+    "artifacts": {
+      "borrow": "sha256:5956dedc075fec1e24532cff57a0643edd6b396798ba4a344b4d0d4ba03cde2a",
+      "claim": "sha256:67c9d20998fd7fcec7267c1cd5b9e37c2c9b702363eca0de8488ec03643dd7ba",
+      "fund": "sha256:0efcb77a93e1a97ccdc2fa295d2817e8442273c6159a17bcd47f922876c8b702",
+      "health": "sha256:fde45622de4b19bc2cfa6cfa35a128beb63d047b9cee2d5e1f5009e7036fb46f",
+      "lease_open": "sha256:01a1f8f565c6a8d6c016354462e5c4ebd51b919d15ec7bef17cd3600b2691539",
+      "lender_deposit": "sha256:058b160d5e83ead897ee1b7de32d79d63f3d74c655475c6f6c717552ea72f2b7",
+      "lender_withdraw": "sha256:cf60a6d0132aca4aad7c8e8d434d659aaba8bd3fa8ee224146e30409aade6fec",
+      "operator": "sha256:eb2ad7469d1e700dc688220120afb864de8b7061dab8575a0f3d5bb285be948b",
+      "reel": "sha256:72aad8db7f1f3f541ca78523ed0aacad4de24be80a60eea38a549ed6b00300ed",
+      "repay": "sha256:e530d8ee4672810180de0656c4b5987fc2e39c17335d4b4ac726d9599e933ed2",
+      "retire": "sha256:e03cde85ea59c09518e8277a57aab495b729c49172709d82a8056bb727f28c2b",
+      "tier": "sha256:67e7cec09366b9405748dc301aac6d6eb72146c0105f1b8ef75ea3cdb665ab93",
+      "trade": "sha256:eb2389072c86a2d032e18a0f91e4d7ad189baa0b1a83af86f853b9d3f380de22",
+      "withdraw": "sha256:2bb4a7c23bd91362218c5d6626f215d8e1b24ea63c43a7b52cd0f206a6b86dd1"
+    },
+    "verificationKeyHashes": {
+      "borrow": "0x192b08e8ba5b6cbde36531d42f5d4a71dd28533b1cf4a0f44d855de0d7bc1682",
+      "claim": "0x1933157a43dfdb98dc2425df8d19fcc8bcddd9de6efde10dbc956c11646dca3a",
+      "fund": "0x0408b2ed3b6c02b12327c03e978dfb6b8d1a9ad81a03e23f55973cf6551e4d93",
+      "health": "0x259e8a01d6a831e4ec3e7d171eded6925f114bcc401cf15254d1fdabb1170c8a",
+      "lease_open": "0x1470117cb4224cdf435e027bc3272e8f8a3428511deb17229873cc99045cfd1c",
+      "lender_deposit": "0x0dcb9f4db2c3637382fa256cb899148802b9cb34f92ec356ecdadcbfdb0b30aa",
+      "lender_withdraw": "0x0f3966cf5cb9bf1f01cb307d1840634a759955b3677aea945d366df7c21f359c",
+      "operator": "0x29b8c96146eb9af99fdc92f20f3bbbffb445dd9d47fce5ff5381d4801177050e",
+      "reel": "0x17c34179c42d29adb269cdca3b8240014dc0f564d425fe6e02956d60dad773c4",
+      "repay": "0x228941f90fd89ce622a482d48f37e9958702b2875612e9399c02ed142b25133d",
+      "retire": "0x2fa93834daf5e17671fd40a855ca1e19f46e6fbce567e4f7ab28791c8f38a924",
+      "tier": "0x25026da735ade19760c37eeaf91fa4b97e0334cc67211b7667c4745a9db21039",
+      "trade": "0x0981326fb3dff57d32b3bbcb8b5e314284b251788b81be6d990dfeba96296514",
+      "withdraw": "0x17bcd67d194232310641f495916dff07849f76dcedf1007ea9ff674cd54bf1ad"
+    }
+  },
+  "broadcasts": "contracts/broadcast/*/46630/run-latest.json",
+  "deployBlockNote": "L2 block of the first core deploy transaction (from receipts). block.number inside the EVM on Arbitrum Orbit is the L1 block.",
+  "referenceAgents": {
+    "owner": "0x1acBC6c09F7d70c239C6b1F28696e1a6189De61a",
+    "leases": {
+      "1": "tide-keeper",
+      "2": "mean-reverter",
+      "3": "index-weaver"
+    },
+    "capitalEachUsdg": 3,
+    "mockRouterUsdg": 1,
+    "openedAt": "2026-12-15",
+    "openTxs": {
+      "1": "0x7df7d409b5be7412cbe15a22cede195e4d567b7a6495ca6bc72f021f0892d294",
+      "2": "0x26e15085ec567fb22ba63d1c0d990d3822fcb60f0fcc9809fb90ffd0230892e6",
+      "3": "0xff5c92eccbd9c0c11def2ceea79756a047842f06b643d76fee69a54e5e5b6679"
+    },
+    "note": "Three small reference Leases, opened with 3 test USDG each."
+  },
+  "explorerVerification": "Blockscout: 36 of 36 (core, 13 verifiers, timelock, MOCK_ router, tokens and feeds) verified on 2026-12-08.",
+  "app": "https://atreid.run"
+}

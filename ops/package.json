@@ -1,0 +1,19 @@
+{
+  "name": "@atreid/ops",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify:testnet": "tsx scripts/verify-chain-facts.ts --chain 46630",
+    "verify:mainnet": "tsx scripts/verify-chain-facts.ts --chain 4663",
+    "lint": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "viem": "2.58.6"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.7",
+    "sharp": "0.35.5",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

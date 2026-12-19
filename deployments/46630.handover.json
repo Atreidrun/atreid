@@ -1,0 +1,6 @@
+{
+  "TimelockController": "0x6825546518B979e049a18F72ab0e664fDEFe23DE",
+  "admin": "0xB9Ae4377b5DF37CE20f19eC5ef9c3Bf0C8DC0e30",
+  "guardian": "0xcE6aF4bA74cee8713EC34cB9840a419f256826E0",
+  "minDelay": 300
+}

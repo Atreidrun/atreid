@@ -1,0 +1,25 @@
+{
+  "chainId": 46630,
+  "checkedAt": "2026-12-14T11:24:24.223Z",
+  "rows": [
+    {
+      "key": "CHAIN_ID",
+      "address": null,
+      "pass": true,
+      "detail": {
+        "actual": 46630
+      }
+    },
+    {
+      "key": "USDG",
+      "address": "0x7E955252E15c84f5768B83c41a71F9eba181802F",
+      "pass": true,
+      "detail": {
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "decimals": 6,
+        "totalSupply": "67640813934561"
+      }
+    }
+  ]
+}

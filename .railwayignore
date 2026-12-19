@@ -1,0 +1,8 @@
+**/node_modules
+**/.next
+**/.turbo
+**/dist
+contracts/
+apps/web/public/circuits
+.env*
+*.key

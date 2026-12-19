@@ -1,0 +1,1828 @@
+{
+  "chainId": 4663,
+  "checkedAt": "2026-12-14T13:31:42.589Z",
+  "rows": [
+    {
+      "key": "CHAIN_ID",
+      "address": null,
+      "pass": true,
+      "detail": {
+        "actual": 4663
+      }
+    },
+    {
+      "key": "USDG",
+      "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "pass": true,
+      "detail": {
+        "name": "Global Dollar",
+        "symbol": "USDG",
+        "decimals": 6,
+        "totalSupply": "640881513958128"
+      }
+    },
+    {
+      "key": "UNISWAP_V3_FACTORY",
+      "address": "0x1f7d7550b1b028f7571e69a784071f0205fd2efa",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "key": "STOCK_NVDA",
+      "address": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+      "pass": true,
+      "detail": {
+        "name": "NVIDIA • Robinhood Token",
+        "symbol": "NVDA",
+        "decimals": 18,
+        "totalSupply": "148256205421940000000000"
+      }
+    },
+    {
+      "key": "FEED_NVDA",
+      "address": "0x379EC4f7C378F34a1B47E4F3cbeBCbAC3E8E9F15",
+      "pass": true,
+      "detail": {
+        "answer": "12737425931",
+        "updatedAt": "1797251691",
+        "description": "RHNVDA / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_NVDA",
+      "address": "0xd4EB21209C4D6093f80B5b84f5C45cc093EA14a3",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0xb75d2D02B0Ec3DE50d32e40A4F1A8DAE8acC4333",
+            "depthUsd": "0",
+            "priceUsd": "207"
+          },
+          {
+            "fee": 500,
+            "pool": "0xd4EB21209C4D6093f80B5b84f5C45cc093EA14a3",
+            "depthUsd": "1559880",
+            "priceUsd": "127"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xB944cec30Bd4175855215D767ADC81F39e5f7E2B",
+            "depthUsd": "177630",
+            "priceUsd": "127"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xc277560DF3689A401bA7deDd7626168b234Ceb5e",
+            "depthUsd": "111082",
+            "priceUsd": "127"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "1559880"
+        },
+        "gapBps": 1,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_TSLA",
+      "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "pass": true,
+      "detail": {
+        "name": "Tesla • Robinhood Token",
+        "symbol": "TSLA",
+        "decimals": 18,
+        "totalSupply": "12695559890000000000000"
+      }
+    },
+    {
+      "key": "FEED_TSLA",
+      "address": "0x4A1166a659A55625345e9515b32adECea5547C38",
+      "pass": true,
+      "detail": {
+        "answer": "35376000000",
+        "updatedAt": "1797251857",
+        "description": "RHTSLA / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_TSLA",
+      "address": "0xf4ACdAEEB7022862A763C9B1B885e11191c889E3",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x7868622Ff2C3b1B6C8acb15fE0bDAEBF043DDa48",
+            "depthUsd": "0",
+            "priceUsd": "1002151"
+          },
+          {
+            "fee": 500,
+            "pool": "0xc4f0172D6ac8DD294Dd1137D047d5E1893760236",
+            "depthUsd": "23695",
+            "priceUsd": "354"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xf4ACdAEEB7022862A763C9B1B885e11191c889E3",
+            "depthUsd": "373546",
+            "priceUsd": "354"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xB349FB08C2712f3A70Bad40a4d006b68d67e888b",
+            "depthUsd": "85666",
+            "priceUsd": "353"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "373546"
+        },
+        "gapBps": 10,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_AAPL",
+      "address": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+      "pass": true,
+      "detail": {
+        "name": "Apple • Robinhood Token",
+        "symbol": "AAPL",
+        "decimals": 18,
+        "totalSupply": "9707822305350000000000"
+      }
+    },
+    {
+      "key": "FEED_AAPL",
+      "address": "0x6B22A786bAa607d76728168703a39Ea9C99f2cD0",
+      "pass": true,
+      "detail": {
+        "answer": "34015825236",
+        "updatedAt": "1797210040",
+        "description": "Robinhood AAPL / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_AAPL",
+      "address": "0xAae0d815EE56e4092a5E5C2911E676Fea50B2d6D",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x60F3Fe775753Aa7BaAe832f8C113212feeaeBfb2",
+            "depthUsd": "0",
+            "priceUsd": "7739184874690267235"
+          },
+          {
+            "fee": 500,
+            "pool": "0xAae0d815EE56e4092a5E5C2911E676Fea50B2d6D",
+            "depthUsd": "86754",
+            "priceUsd": "340"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x783C9bbB765047CFdD2b84b92b2Ca9F11D34b7Ed",
+            "depthUsd": "38196",
+            "priceUsd": "340"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x3714aa8105DE1f384481B425788Af413748C1837",
+            "depthUsd": "795",
+            "priceUsd": "342"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "86754"
+        },
+        "gapBps": 2,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_MSFT",
+      "address": "0xe93237C50D904957Cf27E7B1133b510C669c2e74",
+      "pass": true,
+      "detail": {
+        "name": "Microsoft • Robinhood Token",
+        "symbol": "MSFT",
+        "decimals": 18,
+        "totalSupply": "3835737775870000000000"
+      }
+    },
+    {
+      "key": "FEED_MSFT",
+      "address": "0x45C3C877C15E6BA2EBB19eA114Ea508d14C1Af2E",
+      "pass": true,
+      "detail": {
+        "answer": "44061408735",
+        "updatedAt": "1797244052",
+        "description": "RHMSFT / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_MSFT",
+      "address": "0xeb60bCD1D920ad6E102690CCFC6fB488899E1510",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x3D69Ea64810300877b938E9AD9916C25912c08f5",
+            "depthUsd": "0",
+            "priceUsd": "31868740245219817465"
+          },
+          {
+            "fee": 500,
+            "pool": "0x38fA8bf13A6b2Ac49bE77BABB22C1837d1e505F9",
+            "depthUsd": "0",
+            "priceUsd": "0"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xeb60bCD1D920ad6E102690CCFC6fB488899E1510",
+            "depthUsd": "212805",
+            "priceUsd": "440"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x2Ea9292113514eD84Fd16aA4AD1e416537E39C8c",
+            "depthUsd": "0",
+            "priceUsd": "488"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "212805"
+        },
+        "gapBps": 12,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_SPY",
+      "address": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
+      "pass": true,
+      "detail": {
+        "name": "SPDR S&P 500 ETF Trust • Robinhood Token",
+        "symbol": "SPY",
+        "decimals": 18,
+        "totalSupply": "26852019803380000000000"
+      }
+    },
+    {
+      "key": "FEED_SPY",
+      "address": "0x319724394D3A0e3669269846abE664Cd621f9f6A",
+      "pass": true,
+      "detail": {
+        "answer": "70740823677",
+        "updatedAt": "1797244196",
+        "description": "RHSPY / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_SPY",
+      "address": "0xa7Bb1AC63BBaB0C44316E6c8C455213441689167",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x62FDE201C424d6d07730B77450Dd73928EBAc5f5",
+            "depthUsd": "1",
+            "priceUsd": "732"
+          },
+          {
+            "fee": 500,
+            "pool": "0xa7Bb1AC63BBaB0C44316E6c8C455213441689167",
+            "depthUsd": "57806",
+            "priceUsd": "707"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xA43b424Bc609495AED4BCD88d654934b510B0aD9",
+            "depthUsd": "24009",
+            "priceUsd": "709"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "57806"
+        },
+        "gapBps": 5,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_QQQ",
+      "address": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
+      "pass": true,
+      "detail": {
+        "name": "Invesco QQQ • Robinhood Token",
+        "symbol": "QQQ",
+        "decimals": 18,
+        "totalSupply": "12839002974760000000000"
+      }
+    },
+    {
+      "key": "FEED_QQQ",
+      "address": "0x80901d846d5D7B030F26B480776EE3b29374C2ae",
+      "pass": true,
+      "detail": {
+        "answer": "64069167668",
+        "updatedAt": "1797243838",
+        "description": "Robinhood QQQ / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_QQQ",
+      "address": "0xD60A5d14dB690B7Afad71F76B108071D7175597d",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x4539019B527211998642fEC342C85dcB44c7e5E4",
+            "depthUsd": "0",
+            "priceUsd": "1000091439810"
+          },
+          {
+            "fee": 500,
+            "pool": "0xD60A5d14dB690B7Afad71F76B108071D7175597d",
+            "depthUsd": "1088558",
+            "priceUsd": "640"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xEbD78dcfc8a6b3A696f1E191aD1ff321f9579f79",
+            "depthUsd": "30640",
+            "priceUsd": "641"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x171D5761E63799B49C4F11ebE33dE2Addf13e51b",
+            "depthUsd": "5223",
+            "priceUsd": "639"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "1088558"
+        },
+        "gapBps": 4,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_SPCX",
+      "address": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+      "pass": true,
+      "detail": {
+        "name": "Space Exploration Technologies Corp. Class A Common Stock • Robinhood Token",
+        "symbol": "SPCX",
+        "decimals": 18,
+        "totalSupply": "104002534180000000000000"
+      }
+    },
+    {
+      "key": "FEED_SPCX",
+      "address": "0xB265810950ba6c5C0Ff821c9963014a56fD8Bffb",
+      "pass": true,
+      "detail": {
+        "answer": "14349000000",
+        "updatedAt": "1797254497",
+        "description": "Robinhood SPCX / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_SPCX",
+      "address": "0xc61284332117c3FB23A2A56cceFFD07F7aF60029",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x87C58b43537005189cfc7B512d818dc9125E94FC",
+            "depthUsd": "0",
+            "priceUsd": "142"
+          },
+          {
+            "fee": 500,
+            "pool": "0xc61284332117c3FB23A2A56cceFFD07F7aF60029",
+            "depthUsd": "1199871",
+            "priceUsd": "143"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xEb07d9587eFD1778dFb9c385Ec43EF6d5F9fE401",
+            "depthUsd": "925520",
+            "priceUsd": "143"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xfbB32C09488e3fc33fe6fD84fe6aE442B4d13a31",
+            "depthUsd": "37",
+            "priceUsd": "127"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "1199871"
+        },
+        "gapBps": 33,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_TSM",
+      "address": "0x58FfE4a942d3885bAa22D7520691F611EF09e7AA",
+      "pass": true,
+      "detail": {
+        "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
+        "symbol": "TSM",
+        "decimals": 18,
+        "totalSupply": "3290129737350000000000"
+      }
+    },
+    {
+      "key": "FEED_TSM",
+      "address": "0x874cF94aa8eC88Fd9560094dD065f2fB3E41Fc2F",
+      "pass": true,
+      "detail": {
+        "answer": "33209009318",
+        "updatedAt": "1797246329",
+        "description": "Robinhood TSM / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_TSM",
+      "address": "0x2C240dEcd722b44E1cDE06dB77c2E1B969bE7613",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0x2C240dEcd722b44E1cDE06dB77c2E1B969bE7613",
+            "depthUsd": "0",
+            "priceUsd": "0"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xcCba175D31198E47968a7033179F512D7b38eaD6",
+            "depthUsd": "0",
+            "priceUsd": "431"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x07e8Ea83D4C1340774c8965125e26e12bf943bf1",
+            "depthUsd": "37319",
+            "priceUsd": "333"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "0"
+        },
+        "gapBps": 10000,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_INTC",
+      "address": "0xc72b96e0E48ecd4DC75E1e45396e26300BC39681",
+      "pass": true,
+      "detail": {
+        "name": "Intel • Robinhood Token",
+        "symbol": "INTC",
+        "decimals": 18,
+        "totalSupply": "27034020510000000000000"
+      }
+    },
+    {
+      "key": "FEED_INTC",
+      "address": "0x3f390C5C24628Ac7C489515402235FeAD71D1913",
+      "pass": true,
+      "detail": {
+        "answer": "5439000000",
+        "updatedAt": "1797253491",
+        "description": "RHINTC / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_INTC",
+      "address": "0x2e5a92f5013a64661A49312111be2e8aBd33F56a",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0x2e5a92f5013a64661A49312111be2e8aBd33F56a",
+            "depthUsd": "116118",
+            "priceUsd": "54"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "116118"
+        },
+        "gapBps": 3,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_RGTI",
+      "address": "0x284358abc07F9359f19f4b5b4aC91901Be2597Ba",
+      "pass": true,
+      "detail": {
+        "name": "Rigetti Computing • Robinhood Token",
+        "symbol": "RGTI",
+        "decimals": 18,
+        "totalSupply": "433678910000000000000"
+      }
+    },
+    {
+      "key": "FEED_RGTI",
+      "address": "0x2A045cF1C49c61c166C036d2f06FA2D2d984f765",
+      "pass": true,
+      "detail": {
+        "answer": "1024000000",
+        "updatedAt": "1797254154",
+        "description": "Robinhood RGTI / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_RGTI",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 10000,
+            "pool": "0xb549D4EaF467277E48Aa350f216e413DF8c8BA12",
+            "depthUsd": "2",
+            "priceUsd": "340256786836388094070642339899681172762184831912254"
+          }
+        ],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_META",
+      "address": "0xc0D6457C16Cc70d6790Dd43521C899C87ce02f35",
+      "pass": true,
+      "detail": {
+        "name": "Meta Platforms • Robinhood Token",
+        "symbol": "META",
+        "decimals": 18,
+        "totalSupply": "9069764805900000000000"
+      }
+    },
+    {
+      "key": "FEED_META",
+      "address": "0x7C38C00C30BEe9378381E7B6135d7283356D71b1",
+      "pass": true,
+      "detail": {
+        "answer": "68523683211",
+        "updatedAt": "1797239777",
+        "description": "Robinhood META / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_META",
+      "address": "0xBFEB2e8aDC8AD18878cB4c625e24030B9671E44D",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0xad6Df50832884f3498cd354086CefB0e39070F1B",
+            "depthUsd": "0",
+            "priceUsd": "1000091438465"
+          },
+          {
+            "fee": 500,
+            "pool": "0xBFEB2e8aDC8AD18878cB4c625e24030B9671E44D",
+            "depthUsd": "341669",
+            "priceUsd": "684"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x107a7Cb40d8665360ba10E59471Af06150A50922",
+            "depthUsd": "121921",
+            "priceUsd": "685"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x6FD62e9843aD2Ac2c4fbf2b62647953EA29B3537",
+            "depthUsd": "114",
+            "priceUsd": "684"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "341669"
+        },
+        "gapBps": 17,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_SNDK",
+      "address": "0xB90A19fF0Af67f7779afF50A882A9CfF42446400",
+      "pass": true,
+      "detail": {
+        "name": "Sandisk Corporation • Robinhood Token",
+        "symbol": "SNDK",
+        "decimals": 18,
+        "totalSupply": "1472919498750000000000"
+      }
+    },
+    {
+      "key": "FEED_SNDK",
+      "address": "0xfb133Fa4B7b385802B693a293606682Df47109A3",
+      "pass": true,
+      "detail": {
+        "answer": "68648000000",
+        "updatedAt": "1797253766",
+        "description": "RHSNDK / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_SNDK",
+      "address": "0xc9f2e2229ef638a7629185C9B222aD2eeec39B74",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0xc9f2e2229ef638a7629185C9B222aD2eeec39B74",
+            "depthUsd": "0",
+            "priceUsd": "1549"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xA1e1C9519cD5ae47e9A935645E1A7b935b944559",
+            "depthUsd": "25974",
+            "priceUsd": "686"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "0"
+        },
+        "gapBps": 12572,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_AMZN",
+      "address": "0x12f190a9F9d7D37a250758b26824B97CE941bF54",
+      "pass": true,
+      "detail": {
+        "name": "Amazon • Robinhood Token",
+        "symbol": "AMZN",
+        "decimals": 18,
+        "totalSupply": "8775079830000000000000"
+      }
+    },
+    {
+      "key": "FEED_AMZN",
+      "address": "0xD5a1508ceD74c084eBf3cBe853e2C968fB2a651C",
+      "pass": true,
+      "detail": {
+        "answer": "25271600000",
+        "updatedAt": "1797250667",
+        "description": "Robinhood AMZN / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_AMZN",
+      "address": "0x8AC92DA74AB5F3b1d024Dc1943Ad7e15Dc4179Ef",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x7b242Dfa849419242E3733308D5c91Fe2A7dAe7e",
+            "depthUsd": "0",
+            "priceUsd": "1006463"
+          },
+          {
+            "fee": 500,
+            "pool": "0xa99dea8D168392abb4AEd0419629309DAC7DBfbb",
+            "depthUsd": "50",
+            "priceUsd": "253"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x8AC92DA74AB5F3b1d024Dc1943Ad7e15Dc4179Ef",
+            "depthUsd": "520568",
+            "priceUsd": "253"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x25967b7CA2d06aa46E47e188231cA78c87Ef1FD7",
+            "depthUsd": "0",
+            "priceUsd": "340256786836388094070642339899681172762184831912254"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "520568"
+        },
+        "gapBps": 27,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_CRCL",
+      "address": "0xdF0992E440dD0be65BD8439b609d6D4366bf1CB5",
+      "pass": true,
+      "detail": {
+        "name": "Circle Internet Group • Robinhood Token",
+        "symbol": "CRCL",
+        "decimals": 18,
+        "totalSupply": "173064108650000000000000"
+      }
+    },
+    {
+      "key": "FEED_CRCL",
+      "address": "0x6652eDf64bA3731C4F2D3ce821A0Fb1f1f6b482a",
+      "pass": true,
+      "detail": {
+        "answer": "4431000000",
+        "updatedAt": "1797254308",
+        "description": "Robinhood CRCL / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_CRCL",
+      "address": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0xA01E08626792D78C65c495b581A50D2156dc860C",
+            "depthUsd": "0",
+            "priceUsd": "365"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x654E4143e82a5824445Ade0824351C2A9ACD95a8",
+            "depthUsd": "1707322",
+            "priceUsd": "44"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x9324A34abd68e46CD0f62a561a7Bb10a2B1FA477",
+            "depthUsd": "0",
+            "priceUsd": "80"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "1707322"
+        },
+        "gapBps": 29,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_GOOGL",
+      "address": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+      "pass": true,
+      "detail": {
+        "name": "Alphabet Class A • Robinhood Token",
+        "symbol": "GOOGL",
+        "decimals": 18,
+        "totalSupply": "28660776964720000000000"
+      }
+    },
+    {
+      "key": "FEED_GOOGL",
+      "address": "0xF6f373a037c30F0e5010d854385cA89185AE638b",
+      "pass": true,
+      "detail": {
+        "answer": "26960116391",
+        "updatedAt": "1797251464",
+        "description": "Robinhood GOOGL / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_GOOGL",
+      "address": "0x34D0dC122CF9A8Eb296fC5e0D3A233625D7d19b7",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0xA3617Bb4D7Dc9DD20f79165486097a54b3593164",
+            "depthUsd": "0",
+            "priceUsd": "476082455321323637"
+          },
+          {
+            "fee": 500,
+            "pool": "0x34D0dC122CF9A8Eb296fC5e0D3A233625D7d19b7",
+            "depthUsd": "486224",
+            "priceUsd": "269"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x553e9a453425CD9B90919F317061FbC3794CC57a",
+            "depthUsd": "1651",
+            "priceUsd": "270"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xB2bB17fa1905Bcc1558b5aAeC894faAb666b323A",
+            "depthUsd": "0",
+            "priceUsd": "354"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "486224"
+        },
+        "gapBps": 2,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_BABA",
+      "address": "0xad25Ac6C84D497db898fa1E8387bf6Af3532a1c4",
+      "pass": true,
+      "detail": {
+        "name": "Alibaba • Robinhood Token",
+        "symbol": "BABA",
+        "decimals": 18,
+        "totalSupply": "4874408360000000000000"
+      }
+    },
+    {
+      "key": "FEED_BABA",
+      "address": "0x62Cc8F9b5f56a33c9C8A60c8B92779f523c4E984",
+      "pass": true,
+      "detail": {
+        "answer": "8697885000",
+        "updatedAt": "1797243508",
+        "description": "Robinhood BABA / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_BABA",
+      "address": "0xa57ab582b310dd6f9e934EA1EEEa152741545E6A",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0x368DDD38861d31435d764fC54Df7D16481E3590b",
+            "depthUsd": "0",
+            "priceUsd": "85"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xa57ab582b310dd6f9e934EA1EEEa152741545E6A",
+            "depthUsd": "16714",
+            "priceUsd": "87"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x9EDa4BCb3EBfEdE532f3cAE3864fC0CEFff782Aa",
+            "depthUsd": "1893",
+            "priceUsd": "87"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "16714"
+        },
+        "gapBps": 6,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_CLSK",
+      "address": "0xcBB95BBF36099d34dA091dc6Fa6F49EfA257Cee3",
+      "pass": true,
+      "detail": {
+        "name": "CleanSpark • Robinhood Token",
+        "symbol": "CLSK",
+        "decimals": 18,
+        "totalSupply": "470688980000000000000"
+      }
+    },
+    {
+      "key": "FEED_CLSK",
+      "address": "0x810c12D3a554Bc47fd39597Fe3b3AAC4941F50eF",
+      "pass": true,
+      "detail": {
+        "answer": "460500000",
+        "updatedAt": "1797253766",
+        "description": "Robinhood CLSK / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_CLSK",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 10000,
+            "pool": "0xf58a091afD28F26e7E2a60803e6Dfb5A8e451021",
+            "depthUsd": "0",
+            "priceUsd": "14"
+          }
+        ],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_PLTR",
+      "address": "0x894E1EC2D74FFE5AEF8Dc8A9e84686acCB964F2A",
+      "pass": true,
+      "detail": {
+        "name": "Palantir Technologies • Robinhood Token",
+        "symbol": "PLTR",
+        "decimals": 18,
+        "totalSupply": "11739974490000000000000"
+      }
+    },
+    {
+      "key": "FEED_PLTR",
+      "address": "0x820ABedFF239034956B7A9d2F0a331f9F075eB4c",
+      "pass": true,
+      "detail": {
+        "answer": "18024000000",
+        "updatedAt": "1797246432",
+        "description": "Robinhood PLTR / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_PLTR",
+      "address": "0x851680416A4f4E1c463d45171d61ACDdBc8554c0",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0x703Cf594874608f226E5528fA8A4194E7b61Bd40",
+            "depthUsd": "1055",
+            "priceUsd": "179"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x851680416A4f4E1c463d45171d61ACDdBc8554c0",
+            "depthUsd": "64785",
+            "priceUsd": "179"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "64785"
+        },
+        "gapBps": 15,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_MU",
+      "address": "0xfF080c8ce2E5feadaCa0Da81314Ae59D232d4afD",
+      "pass": true,
+      "detail": {
+        "name": "Micron Technology • Robinhood Token",
+        "symbol": "MU",
+        "decimals": 18,
+        "totalSupply": "5607736502840000000000"
+      }
+    },
+    {
+      "key": "FEED_MU",
+      "address": "0x425EEFdCf05ed6526C3cE61Af99429A228a6d596",
+      "pass": true,
+      "detail": {
+        "answer": "76398013155",
+        "updatedAt": "1797253774",
+        "description": "RHMU / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_MU",
+      "address": "0xd057B1Bc54917855BBee58eAd58647f47caB35E5",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0x6fD0f36320A1E50e42f130CE4A5C530B992a0A14",
+            "depthUsd": "0",
+            "priceUsd": "907"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xd057B1Bc54917855BBee58eAd58647f47caB35E5",
+            "depthUsd": "883771",
+            "priceUsd": "764"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "883771"
+        },
+        "gapBps": 0,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_RKLB",
+      "address": "0x3b14C39E89D60D627b42a1A4CA45b5bb45Fc12e2",
+      "pass": true,
+      "detail": {
+        "name": "Rocket Lab Corporation • Robinhood Token",
+        "symbol": "RKLB",
+        "decimals": 18,
+        "totalSupply": "864229320000000000000"
+      }
+    },
+    {
+      "key": "FEED_RKLB",
+      "address": "0x045477BF65Aef6f4F2386ad0164579e48381CC74",
+      "pass": true,
+      "detail": {
+        "answer": "5594500000",
+        "updatedAt": "1797249655",
+        "description": "Robinhood RKLB / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_RKLB",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 10000,
+            "pool": "0xa9888De1B9D64A93eaeb495A39FE9B3d00654928",
+            "depthUsd": "0",
+            "priceUsd": "0"
+          }
+        ],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_CRWV",
+      "address": "0x5f10A1C971B69e47e059e1dC91901B59b3fB49C3",
+      "pass": true,
+      "detail": {
+        "name": "CoreWeave • Robinhood Token",
+        "symbol": "CRWV",
+        "decimals": 18,
+        "totalSupply": "8829894380000000000000"
+      }
+    },
+    {
+      "key": "FEED_CRWV",
+      "address": "0xe1b3aABCAFAd1c94708dc1367dcfF8Aa4407487C",
+      "pass": true,
+      "detail": {
+        "answer": "4057500000",
+        "updatedAt": "1797255031",
+        "description": "Robinhood CRWV / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_CRWV",
+      "address": "0x556E74940e01C4b449A97E9D0C5F3360AF210bcd",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0x556E74940e01C4b449A97E9D0C5F3360AF210bcd",
+            "depthUsd": "0",
+            "priceUsd": "87"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x6F738780702939C37454816775B411E2Ae5849Da",
+            "depthUsd": "1549",
+            "priceUsd": "40"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "0"
+        },
+        "gapBps": 11576,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_AMD",
+      "address": "0x86923f96303D656E4aa86D9d42D1e57ad2023fdC",
+      "pass": true,
+      "detail": {
+        "name": "AMD • Robinhood Token",
+        "symbol": "AMD",
+        "decimals": 18,
+        "totalSupply": "5144831000000000000000"
+      }
+    },
+    {
+      "key": "FEED_AMD",
+      "address": "0x943A29E7ae51A4798823ca9eEd2ed533B2A22C72",
+      "pass": true,
+      "detail": {
+        "answer": "41818100000",
+        "updatedAt": "1797249657",
+        "description": "RHAMD / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_AMD",
+      "address": "0x48D284A2A4d3DC1b3Da08231Fe44317e7e7Aa51f",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x4EE16fE614F3a04f1510EDf1932A41cBd5C4af9C",
+            "depthUsd": "0",
+            "priceUsd": "1000091438017"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x48D284A2A4d3DC1b3Da08231Fe44317e7e7Aa51f",
+            "depthUsd": "115118",
+            "priceUsd": "418"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xD6aF1dcB75cdAE4F2efc403A58eF023A51edC686",
+            "depthUsd": "1690",
+            "priceUsd": "419"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "115118"
+        },
+        "gapBps": 5,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_EWY",
+      "address": "0x7f0aBeF0C07280F82c6a08ead09dEd6BAE2C13Fc",
+      "pass": true,
+      "detail": {
+        "name": "iShares MSCI South Korea fund • Robinhood Token",
+        "symbol": "EWY",
+        "decimals": 18,
+        "totalSupply": "669309340000000000000"
+      }
+    },
+    {
+      "key": "FEED_EWY",
+      "address": "0xEFdf54610B62A7753Ec30bDc380847c12D32e1D1",
+      "pass": true,
+      "detail": {
+        "answer": "14126500000",
+        "updatedAt": "1797246341",
+        "description": "Robinhood EWY / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_EWY",
+      "address": "0xE180B7Fd9acc014d9fbd0d46a9038EDb30008482",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0xE180B7Fd9acc014d9fbd0d46a9038EDb30008482",
+            "depthUsd": "0",
+            "priceUsd": "165"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x23A254C637Ef0F13F6259586f059FFf52b89ed6b",
+            "depthUsd": "0",
+            "priceUsd": "0"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "0"
+        },
+        "gapBps": 1730,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_USO",
+      "address": "0xa30FA36Db767ad9eD3f7a60fC79526fB4d56D344",
+      "pass": true,
+      "detail": {
+        "name": "United States Oil Fund • Robinhood Token",
+        "symbol": "USO",
+        "decimals": 18,
+        "totalSupply": "15857259170000000000000"
+      }
+    },
+    {
+      "key": "FEED_USO",
+      "address": "0x75a9c76Ef439e2C7c2E5a34Ab105EcFe3766431c",
+      "pass": true,
+      "detail": {
+        "answer": "13036000000",
+        "updatedAt": "1797249854",
+        "description": "RHUSO / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_USO",
+      "address": "0x02175608F1b5E6b5ed221cCFdC7Be197D111D915",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0x02175608F1b5E6b5ed221cCFdC7Be197D111D915",
+            "depthUsd": "1125762",
+            "priceUsd": "130"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x6ED11C7DfD8e2ca5620eed29a7B9b53AE90dD0D2",
+            "depthUsd": "109849",
+            "priceUsd": "129"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "1125762"
+        },
+        "gapBps": 21,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_COIN",
+      "address": "0x6330D8C3178a418788dF01a47479c0ce7CCF450b",
+      "pass": true,
+      "detail": {
+        "name": "Coinbase • Robinhood Token",
+        "symbol": "COIN",
+        "decimals": 18,
+        "totalSupply": "25745252000000000000000"
+      }
+    },
+    {
+      "key": "FEED_COIN",
+      "address": "0xA3a468A452940B7D6b69991207B508c609a98Ef2",
+      "pass": true,
+      "detail": {
+        "answer": "9803000000",
+        "updatedAt": "1797253802",
+        "description": "Robinhood COIN / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_COIN",
+      "address": "0x3a6eC0aa6C702323414d449B5F60f4B742A82dED",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x1AA941420f6347cf004E2D21E40F0632D8862cf8",
+            "depthUsd": "0",
+            "priceUsd": "190"
+          },
+          {
+            "fee": 500,
+            "pool": "0x3a6eC0aa6C702323414d449B5F60f4B742A82dED",
+            "depthUsd": "50476",
+            "priceUsd": "98"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x5C51A0035051fa2DB80AEc8781Be3bD6207d27E0",
+            "depthUsd": "0",
+            "priceUsd": "154"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xB649fE35Ff2855adeF4c9A140F86E3248fAFC910",
+            "depthUsd": "0",
+            "priceUsd": "189"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "50476"
+        },
+        "gapBps": 37,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_NBIS",
+      "address": "0x9D9c6684F596F66a64C030B93A886D51Fd4D7931",
+      "pass": true,
+      "detail": {
+        "name": "Nebius Group • Robinhood Token",
+        "symbol": "NBIS",
+        "decimals": 18,
+        "totalSupply": "3041542090000000000000"
+      }
+    },
+    {
+      "key": "FEED_NBIS",
+      "address": "0xE1D87B116Ba0fe898998f1D140339D1fA1E09705",
+      "pass": true,
+      "detail": {
+        "answer": "8314500000",
+        "updatedAt": "1797253501",
+        "description": "Robinhood NBIS / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_NBIS",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 10000,
+            "pool": "0x0DDA7C6A2ccE72aBbFA88394aFe407fF98417448",
+            "depthUsd": "0",
+            "priceUsd": "233"
+          }
+        ],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_IONQ",
+      "address": "0x558378E000D634A36593E338eBacdd6207640EfE",
+      "pass": true,
+      "detail": {
+        "name": "IonQ • Robinhood Token",
+        "symbol": "IONQ",
+        "decimals": 18,
+        "totalSupply": "342918700000000000000"
+      }
+    },
+    {
+      "key": "FEED_IONQ",
+      "address": "0x22EfeC4919baf55F360E0EDee4AbEB26DE4971eb",
+      "pass": true,
+      "detail": {
+        "answer": "2886000000",
+        "updatedAt": "1797253790",
+        "description": "Robinhood IONQ / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_IONQ",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 10000,
+            "pool": "0xbc44b11f569d3FEEd9B4088F5A3fC569D2E3c77F",
+            "depthUsd": "0",
+            "priceUsd": "30"
+          }
+        ],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_ORCL",
+      "address": "0xb0992820E760d836549ba69BC7598b4af75dEE03",
+      "pass": true,
+      "detail": {
+        "name": "Oracle • Robinhood Token",
+        "symbol": "ORCL",
+        "decimals": 18,
+        "totalSupply": "4384196357020000000000"
+      }
+    },
+    {
+      "key": "FEED_ORCL",
+      "address": "0x0e6a64a2B58A6693a531E6c555f3A5d042eEA844",
+      "pass": true,
+      "detail": {
+        "answer": "9920024278",
+        "updatedAt": "1797251875",
+        "description": "Robinhood ORCL / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_ORCL",
+      "address": null,
+      "pass": false,
+      "detail": {
+        "pools": [],
+        "deepest": null,
+        "gapBps": null,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_GME",
+      "address": "0x1b0E319c6A659F002271B69dB8A7df2F911c153E",
+      "pass": true,
+      "detail": {
+        "name": "GameStop • Robinhood Token",
+        "symbol": "GME",
+        "decimals": 18,
+        "totalSupply": "98115982480000000000000"
+      }
+    },
+    {
+      "key": "FEED_GME",
+      "address": "0x27C71df6A64fB476468EdF256CF72c038baB5B67",
+      "pass": true,
+      "detail": {
+        "answer": "2066500000",
+        "updatedAt": "1797250349",
+        "description": "Robinhood GME / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_GME",
+      "address": "0xE2b46c905E12Ab8E2f864e4821a4325884C1B126",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0xB7723619E09e9317b3e538E7531eCbB910Aec107",
+            "depthUsd": "0",
+            "priceUsd": "21"
+          },
+          {
+            "fee": 500,
+            "pool": "0xE2b46c905E12Ab8E2f864e4821a4325884C1B126",
+            "depthUsd": "26447",
+            "priceUsd": "20"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x0A0675689C2Ad2a3aDe86539BCbD27B6c0764e9d",
+            "depthUsd": "1603",
+            "priceUsd": "20"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xE9713f453aDB9245B19559790c96F470a18F2fDF",
+            "depthUsd": "187619",
+            "priceUsd": "20"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "26447"
+        },
+        "gapBps": 19,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_MSTR",
+      "address": "0xec262a75e413fAfD0dF80480274532C79D42da09",
+      "pass": true,
+      "detail": {
+        "name": "Strategy Inc. • Robinhood Token",
+        "symbol": "MSTR",
+        "decimals": 18,
+        "totalSupply": "105059980120000000000000"
+      }
+    },
+    {
+      "key": "FEED_MSTR",
+      "address": "0x396118bdFB181e6240E74D243F266B061c0edc3D",
+      "pass": true,
+      "detail": {
+        "answer": "6048000000",
+        "updatedAt": "1797255077",
+        "description": "Robinhood MSTR / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_MSTR",
+      "address": "0x2C08bCEf714bc8124972B7181494FC598e8Ed111",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0xa8F372b32b9487Ec4d77Fb2046A3bd4a8c6d8a8f",
+            "depthUsd": "0",
+            "priceUsd": "154"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x2C08bCEf714bc8124972B7181494FC598e8Ed111",
+            "depthUsd": "3274",
+            "priceUsd": "0"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x17578C0e0D15da44f31677263114F71aE76653EA",
+            "depthUsd": "106626",
+            "priceUsd": "60"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "3274"
+        },
+        "gapBps": 10000,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_SLV",
+      "address": "0x411eFb0E7f985935DAec3D4C3ebaEa0d0AD7D89f",
+      "pass": true,
+      "detail": {
+        "name": "iShares Silver Trust • Robinhood Token",
+        "symbol": "SLV",
+        "decimals": 18,
+        "totalSupply": "41942538950000000000000"
+      }
+    },
+    {
+      "key": "FEED_SLV",
+      "address": "0x209b73908e92Ae021826eD79609845451Ecba2ce",
+      "pass": true,
+      "detail": {
+        "answer": "3879500000",
+        "updatedAt": "1797253383",
+        "description": "Robinhood SLV / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_SLV",
+      "address": "0x8cB787e6c315D464775289BaD00FDD67d53Ecb3D",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 500,
+            "pool": "0x37ED4621D1Eb3aBC9e551a888E6AaF0A41F7be8e",
+            "depthUsd": "38",
+            "priceUsd": "38"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x8cB787e6c315D464775289BaD00FDD67d53Ecb3D",
+            "depthUsd": "169871",
+            "priceUsd": "38"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x0Fa7BC480885DCf58Ad2ef63eC7289cF2481D51c",
+            "depthUsd": "15528",
+            "priceUsd": "38"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "169871"
+        },
+        "gapBps": 14,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "STOCK_ASML",
+      "address": "0x47F93d52cBeC7C6D2CfC080e154002370a60dAEA",
+      "pass": true,
+      "detail": {
+        "name": "ASML Holding NV • Robinhood Token",
+        "symbol": "ASML",
+        "decimals": 18,
+        "totalSupply": "53593785100000000000"
+      }
+    },
+    {
+      "key": "FEED_ASML",
+      "address": "0xB4106147E8cce40b7d46124090d373A71b70f87D",
+      "pass": true,
+      "detail": {
+        "answer": "131636974781",
+        "updatedAt": "1797251043",
+        "description": "Robinhood ASML / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_ASML",
+      "address": "0xce79c1B7b5f9Ae1aab3B1796e7Fcd2F5F24cF265",
+      "pass": false,
+      "detail": {
+        "pools": [
+          {
+            "fee": 3000,
+            "pool": "0xce79c1B7b5f9Ae1aab3B1796e7Fcd2F5F24cF265",
+            "depthUsd": "82",
+            "priceUsd": "1316"
+          },
+          {
+            "fee": 10000,
+            "pool": "0xedb22516B14Eb2d1C86927Db373B0E8bF70F5cD1",
+            "depthUsd": "16176",
+            "priceUsd": "1315"
+          }
+        ],
+        "deepest": {
+          "fee": 3000,
+          "depthUsd": "82"
+        },
+        "gapBps": 4,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "CRYPTO_WETH",
+      "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "pass": true,
+      "detail": {
+        "name": "WETH",
+        "symbol": "WETH",
+        "decimals": 18,
+        "totalSupply": "32881402370070458951909"
+      }
+    },
+    {
+      "key": "FEED_WETH",
+      "address": "0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9",
+      "pass": true,
+      "detail": {
+        "answer": "144796608135",
+        "updatedAt": "1797248595",
+        "description": "ETH / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_WETH",
+      "address": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca",
+            "depthUsd": "7831335",
+            "priceUsd": "1452"
+          },
+          {
+            "fee": 500,
+            "pool": "0x69BfaF19C9f377BB306a89aEd9F6B07e2c1a8d9a",
+            "depthUsd": "681015",
+            "priceUsd": "1452"
+          },
+          {
+            "fee": 3000,
+            "pool": "0xa9188730Fe85Be88ad499D7d52B099e800fB0334",
+            "depthUsd": "734249",
+            "priceUsd": "1448"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x5f009E071F07e92B6C624e83F52F17bBDa34680D",
+            "depthUsd": "30551",
+            "priceUsd": "1458"
+          }
+        ],
+        "deepest": {
+          "fee": 100,
+          "depthUsd": "7831335"
+        },
+        "gapBps": 31,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    },
+    {
+      "key": "CRYPTO_cbBTC",
+      "address": "0xCEC185eB182c47d1bA1EFc84e6959e18cd620Be4",
+      "pass": true,
+      "detail": {
+        "name": "Coinbase Wrapped BTC",
+        "symbol": "cbBTC",
+        "decimals": 8,
+        "totalSupply": "4887187403"
+      }
+    },
+    {
+      "key": "FEED_cbBTC",
+      "address": "0x0009cD492adf8167f9eEBf1293556A673530a21a",
+      "pass": true,
+      "detail": {
+        "answer": "4678739497437",
+        "updatedAt": "1797241000",
+        "description": "CBBTC / USD",
+        "decimals": 8
+      }
+    },
+    {
+      "key": "POOL_cbBTC",
+      "address": "0x9664D869540E9D0a76f12C6623946C6D5d201e09",
+      "pass": true,
+      "detail": {
+        "pools": [
+          {
+            "fee": 100,
+            "pool": "0xfddCaD5EFb33B2Efb124DF56E5cC4b39C8688702",
+            "depthUsd": "0",
+            "priceUsd": "52404"
+          },
+          {
+            "fee": 500,
+            "pool": "0x9664D869540E9D0a76f12C6623946C6D5d201e09",
+            "depthUsd": "151476",
+            "priceUsd": "46900"
+          },
+          {
+            "fee": 3000,
+            "pool": "0x2BDA432a0bCCbFB38522824986772eDc3A569c35",
+            "depthUsd": "11516",
+            "priceUsd": "46815"
+          },
+          {
+            "fee": 10000,
+            "pool": "0x9628C6b2F612F5C8eF45Fe9973196002Aa1a2767",
+            "depthUsd": "0",
+            "priceUsd": "77399"
+          }
+        ],
+        "deepest": {
+          "fee": 500,
+          "depthUsd": "151476"
+        },
+        "gapBps": 24,
+        "rule": "deepest pool below the 1% fee tier at least 10,000 USD and within 5% of the feed (docs/03 steps 4 and 5)"
+      }
+    }
+  ]
+}
