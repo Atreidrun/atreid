@@ -1,0 +1,47 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "ci-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  typescript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm test
+      - run: pnpm lint
+  contracts:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: contracts } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { submodules: recursive }
+      - uses: foundry-rs/foundry-toolchain@v1
+      - run: forge fmt --check
+      - run: forge build
+      - run: forge test
+  circuits:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: packages/circuits } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: noir-lang/noirup@v0.1.4
+        with: { toolchain: 1.0.0 }
+      - run: cd target && sha256sum -c ../ARTIFACTS.sha256
+      - run: nargo check
+      - name: Compile and compare with the committed bytecode
+        run: |
+          cp -r target /tmp/committed
+          nargo compile --workspace
+          for f in /tmp/committed/*.json; do
+            n=$(basename "$f")
+            [ "$(jq -r .bytecode "$f" | sha256sum)" = "$(jq -r .bytecode "target/$n" | sha256sum)" ] && echo "same $n" || { echo "DIFFERENT $n"; exit 1; }
+          done
+      - run: nargo test
