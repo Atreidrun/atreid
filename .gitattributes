@@ -1,0 +1,13 @@
+# LF in every checkout: CI, the deploy images and the tests that read source files expect it.
+* text=auto eol=lf
+contracts/test/fixtures/proofs/** binary
+contracts/test/fixtures/scenario/proofs/** binary
+
+# Generated files, folded in diffs and left out of the language statistics.
+contracts/src/verifiers/** linguist-generated
+contracts/src/veil/Poseidon2Split.sol linguist-generated
+contracts/broadcast/** linguist-generated
+packages/circuits/target/** linguist-generated
+packages/shared/src/fixtures/data/** linguist-generated
+packages/shared/src/abis/** linguist-generated
+*.nr linguist-language=Rust
