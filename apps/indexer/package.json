@@ -1,0 +1,26 @@
+{
+    "name":  "@atreid/indexer",
+    "version":  "0.0.0",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "ponder dev",
+                    "start":  "ponder start --schema ${DATABASE_SCHEMA:-atreid}_${RAILWAY_DEPLOYMENT_ID%%-*} --views-schema ${VIEWS_SCHEMA:-atreid_live}",
+                    "codegen":  "ponder codegen",
+                    "build":  "node -e \"console.log(\u0027indexer: type-checked by ponder codegen at deploy\u0027)\"",
+                    "typecheck":  "tsc --noEmit -p .",
+                    "lint":  "tsc --noEmit -p .",
+                    "test":  "vitest run"
+                },
+    "dependencies":  {
+                         "@atreid/shared":  "workspace:*",
+                         "hono":  "4.13.22",
+                         "ponder":  "0.18.9",
+                         "viem":  "2.58.6"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "26.6.7",
+                            "typescript":  "7.0.2",
+                            "vitest":  "5.1.1"
+                        }
+}

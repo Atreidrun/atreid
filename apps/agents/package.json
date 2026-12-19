@@ -1,0 +1,31 @@
+{
+  "name": "@atreid/agents",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/run.js",
+    "bootstrap": "node dist/bootstrap.js",
+    "operator-cut": "node dist/operator-cut.js",
+    "typecheck": "tsc -p . --noEmit",
+    "lint": "tsc -p . --noEmit",
+    "test": "vitest run",
+    "tide-keeper": "node dist/run.js tide-keeper",
+    "mean-reverter": "node dist/run.js mean-reverter",
+    "index-weaver": "node dist/run.js index-weaver",
+    "agentlayer-setup": "node dist/agentlayer-setup.js",
+    "publish-case": "node dist/publish-case.js"
+  },
+  "dependencies": {
+    "@atreid/sdk": "workspace:*",
+    "@atreid/shared": "workspace:*",
+    "@atreid/veil": "workspace:*",
+    "viem": "2.58.6"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.7",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  }
+}

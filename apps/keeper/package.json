@@ -1,0 +1,9 @@
+{
+  "name": "@atreid/keeper",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "lint": "tsc -p . --noEmit", "test": "vitest run", "start": "node dist/main.js" },
+  "dependencies": { "@atreid/sdk": "workspace:*", "@atreid/shared": "workspace:*", "@atreid/veil": "workspace:*", "postgres": "4.1.1", "viem": "2.58.6" },
+  "devDependencies": { "@types/node": "26.6.7", "typescript": "7.0.2", "vitest": "5.1.1" }
+}

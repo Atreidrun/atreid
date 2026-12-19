@@ -1,0 +1,9 @@
+{
+  "name": "@atreid/replay",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tsc -p .", "typecheck": "tsc -p . --noEmit", "lint": "tsc -p . --noEmit", "test": "vitest run", "start": "node dist/main.js" },
+  "dependencies": { "@anthropic-ai/sdk": "1.22.0", "@atreid/shared": "workspace:*", "postgres": "4.1.1" },
+  "devDependencies": { "@types/node": "26.6.7", "typescript": "7.0.2", "vitest": "5.1.1" }
+}
