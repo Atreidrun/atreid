@@ -1,0 +1,22 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.39" # pinned: the version the testnet deploy was built with (bytecode metadata)
+via_ir = true
+optimizer = true
+optimizer_runs = 200
+fs_permissions = [{ access = "read-write", path = "../deployments" }, { access = "read", path = "../packages/shared/test-vectors" }, { access = "read", path = "../ops/calendar" }, { access = "read", path = "./test/fixtures" }, { access = "read-write", path = "./test/fixtures/scenario" }]
+
+# bb generated Honk verifiers are written for the legacy pipeline and hit stack too deep under via_ir.
+additional_compiler_profiles = [{ name = "verifiers", via_ir = false, optimizer = true, optimizer_runs = 200 }, { name = "hasher", via_ir = true, optimizer = true, optimizer_runs = 1000000 }]
+# The split Poseidon2 hasher is built with 1,000,000 optimizer runs, as in poseidon2-evm itself: about 20k gas per
+# hash instead of 47k at 200 runs.
+compilation_restrictions = [{ paths = "src/verifiers/**", via_ir = false }, { paths = "src/veil/Poseidon2Split.sol", min_optimizer_runs = 1000000 }]
+
+# forge fmt --check is part of the docs/12 section 5 gate. Generated code stays as its generator wrote it:
+# the bb Honk verifiers (their hashes are in the circuit artifacts) and the split Poseidon2 hasher.
+[fmt]
+ignore = ["src/verifiers/**", "src/veil/Poseidon2Split.sol"]
